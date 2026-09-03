@@ -1,0 +1,9 @@
+DAT:select
+tile 365 25 130 90
+flags =  current on viewer 1 parlanguage 0
+inputs
+{
+0 	reorder2
+}
+color 0.55 0.55 0.55 
+end

@@ -1,0 +1,7 @@
+?
+fromop 201326609 "" me.parent()
+dat 67108864 isolated
+execute 67108864 end
+defaultreadencoding 67108864 cp1252
+language 67108864 python
+?

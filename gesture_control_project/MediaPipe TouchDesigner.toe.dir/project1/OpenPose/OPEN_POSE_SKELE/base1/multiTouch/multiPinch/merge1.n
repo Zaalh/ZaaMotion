@@ -1,0 +1,10 @@
+DAT:merge
+tile 641 -396 78 52
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	mtouchin1
+1 	fakeFinger
+}
+color 0.55 0.55 0.55 
+end

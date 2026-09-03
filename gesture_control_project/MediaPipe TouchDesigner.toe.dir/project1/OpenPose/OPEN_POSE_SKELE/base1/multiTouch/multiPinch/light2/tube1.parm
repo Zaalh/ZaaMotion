@@ -1,0 +1,11 @@
+?
+type 67108864 prim
+orient 67108864 z
+tx 67108864 0
+ty 67108864 0
+tz 67108881 -0.5 -ch(\"height\")*.5
+rad1 67108864 0.01
+rad2 67108881 0 sin(ch(\"../coneangle\")/2)
+height 67108881 1 cos(ch(\"../coneangle\")/2)
+reverseanchors 67108864 on
+?

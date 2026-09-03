@@ -1,0 +1,10 @@
+?
+repsuffixstart 67108864 0
+template 67108864 interactors
+opprefix 67108864 cursor
+master 67108864 mastercursor1
+destination 201326609 "" me.parent()
+callbacks 67108864 replicator1_callbacks
+layoutorigin1 67108864 1800
+layoutorigin2 67108864 -190
+?

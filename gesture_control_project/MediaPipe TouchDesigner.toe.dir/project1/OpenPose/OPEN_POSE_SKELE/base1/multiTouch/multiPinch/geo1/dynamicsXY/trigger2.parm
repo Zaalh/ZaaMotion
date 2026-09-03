@@ -1,0 +1,12 @@
+?
+pageindex 67108864 2
+multitrigger 67108864 add
+attack 67108864 0
+peaklen 67108864 0
+decay 67108864 0
+sustain 67108864 1
+release 67108864 0.4
+rate 201326609 60 me.time.rate
+timeslice 67108864 on
+autoexportroot 201326609 "" me.parent()
+?

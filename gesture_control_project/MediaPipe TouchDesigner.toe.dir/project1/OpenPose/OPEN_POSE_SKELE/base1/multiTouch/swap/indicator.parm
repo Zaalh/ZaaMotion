@@ -1,0 +1,20 @@
+?
+x 67108866 0
+w 67108913 20 "parent().height * me.par.Iconaspect"
+layer 67108864 2
+vmode 67108864 fill
+display 67108913 on "int(parent().par.Indicator!='text' or (parent().par.Behavior=='pulse' and parent().par.Labellocate!='none'))"
+clickthrough 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108913 selectIndicator me.par.Iconswitch.eval()
+borderaalpha 67108864 0
+borderbalpha 67108864 0
+borderover 67108864 off
+Topoff 67108977 "('dotoff' if parent().par.Icontopon==None else parent().par.Icontopon) if parent().par.Icontopoff==None else parent().par.Icontopoff" "('./dotoff' if parent().par.Icontopon==None else parent().par.Icontopon) if parent().par.Icontopoff==None else parent().par.Icontopoff"
+Topon 67108977 "'dotoffon' if parent().par.Icontopon==None else parent().par.Icontopon" "'./dotoff' if parent().par.Icontopon==None else parent().par.Icontopon"
+Topoffroll 67108977 "" "(me.par.Topoff if parent().par.Icontopoff==None else parent().par.Icontopoff) if parent().par.Icontopoffroll==None else parent().par.Icontopoffroll"
+Toponroll 67108977 "me.par.Topon if parent().par.Icontoponroll==None else parent().par.Icontoponroll" "me.par.Topon if parent().par.Icontoponroll==None else parent().par.Icontoponroll"
+Iconswitch 67108977 "" "[me.par.Topoff.eval(), me.par.Topon.eval(), me.par.Topoffroll.eval(), me.par.Toponroll.eval()][int(op('tstate')[0])]"
+Iconaspect 67108977 0 "me.par.Iconswitch.eval().width / me.par.Iconswitch.eval().height"
+?

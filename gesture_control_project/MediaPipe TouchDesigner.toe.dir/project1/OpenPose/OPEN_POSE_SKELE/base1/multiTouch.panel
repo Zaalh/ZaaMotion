@@ -1,0 +1,15 @@
+1
+3
+12
+rollu 0.51681
+rollv 0.50904
+radioname sswap
+lradioname sswap
+mradioname s0
+rradioname scursor1
+children 2
+display 0
+screenw 1280
+screenh 720
+screenwm 1280
+screenhm 720

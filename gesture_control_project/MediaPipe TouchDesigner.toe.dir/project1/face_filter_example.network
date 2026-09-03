@@ -1,0 +1,17 @@
+1
+compinputs
+{
+0 	face_tracking/blend_shapes
+	blend_shapes
+	CHOP
+1 	face_tracking/transformation_matricies
+	transformation_matrix
+	CHOP
+2 	face_tracking/faceMask1
+	face1
+	SOP
+3 	""
+	in4
+	DAT
+}
+end

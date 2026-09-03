@@ -1,0 +1,10 @@
+SOP:transform
+tile 1366 560 68 60
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	trace1
+}
+color 0.55 0.55 0.55 
+view 34 0.2 1 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 -1 1 15 1 1 1 195 787 1 -1 1 1 9 0 0 3 0 1
+end

@@ -1,0 +1,6 @@
+?
+group 67108880 Irises op.TDDialogs.op('CompEditor/pagesAndParameters/listerPars')
+negate 67108864 keep
+rangestart 67108864 0
+rangeend 201326609 0 "me.inputs[0].numPrims if me.par.entity == 'primitive' else me.inputs[0].numPoints"
+?

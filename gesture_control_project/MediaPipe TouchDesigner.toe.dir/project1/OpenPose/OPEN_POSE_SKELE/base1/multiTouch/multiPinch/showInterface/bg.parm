@@ -1,0 +1,27 @@
+?
+pageindex 67108864 1
+text 67108864 Show\\nInterface
+legacyparsing 67108864 on
+chopvaluereplace 67108864 on
+legacyfontselection 67108864 on
+dispmethod 67108864 scalable
+antialias 67108864 aa1
+fontsizex 67108864 16
+fontcolorr 67108881 1 op('color')[int(op('i')['state']+1),'font']
+fontcolorg 67108881 1 op('color')[int(op('i')['state']+1),'font']
+fontcolorb 67108881 1 op('color')[int(op('i')['state']+1),'font']
+bgcolorr 67108881 0 op('color')[int(op('i')['state']+1),'background']
+bgcolorg 67108881 0 op('color')[int(op('i')['state']+1),'background']
+bgcolorb 67108881 0 op('color')[int(op('i')['state']+1),'background']
+bgalpha 67108864 1
+borderar 67108881 1 op('color')[int(op('i')['state']+1),'border']
+borderag 67108881 1 op('color')[int(op('i')['state']+1),'border']
+borderab 67108881 1 op('color')[int(op('i')['state']+1),'border']
+leftborder 67108864 bordera
+rightborder 67108864 bordera
+bottomborder 67108864 bordera
+topborder 67108864 bordera
+resolutionw 67108880 110 me.parent().par.panelw
+resolutionh 67108880 110 me.parent().par.panelh
+resmult 67108864 off
+?

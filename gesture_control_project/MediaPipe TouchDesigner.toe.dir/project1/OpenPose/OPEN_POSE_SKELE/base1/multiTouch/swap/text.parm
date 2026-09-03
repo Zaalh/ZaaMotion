@@ -1,0 +1,43 @@
+?
+pageindex 67108864 1
+text 67108913 Derivative "[parent().par.Textoff, parent().par.Texton, parent().par.Textoff, parent().par.Texton][int(math.ceil(op('tstate')[0]))]"
+type 67108864 multiline
+legacyfontselection 67108864 on
+scaletofit 67108864 onlyshrink
+fontsize 67108898 20
+fontcolorr 67108913 0.5 [.7,.85][parent().panel.select]
+fontcolorg 67108913 0.5 me.par.fontcolorr
+fontcolorb 67108913 0.5 me.par.fontcolorr
+textoffsetx 67108866 0
+textoffsety 67108864 0
+textpaddingl 67108864 5
+textpaddingr 67108864 5
+textpaddingb 67108864 3
+textpaddingt 67108864 3
+alignx 67108866 center
+x 67108866 0
+w 67108898 400
+h 67108898 300
+layer 67108864 2
+display 67108913 on "not (int(parent().par.Indicator!='text' or (parent().par.Behavior=='pulse' and parent().par.Labellocate!='none')))"
+clickthrough 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67108913 0.23 [.045,.2][int(parent().par.Value1)]
+bgcolorg 67108913 0.23 me.par.bgcolorr
+bgcolorb 67108913 0.23 me.par.bgcolorr
+bgalpha 67108913 1 [.3,0][parent().par.Behavior=='pulse']
+borderar 67108913 0.17 [.17,.6,.5,.9][int(op('tstate')[0])]
+borderag 67108913 0.17 me.par.borderar
+borderab 67108913 0.17 me.par.borderar
+borderaalpha 67108913 1 [1,0][parent().par.Behavior=='pulse']
+leftborder 67108864 bordera
+leftborderi 67108864 bordera
+rightborder 67108864 bordera
+rightborderi 67108864 bordera
+bottomborder 67108864 bordera
+bottomborderi 67108864 bordera
+topborder 67108864 bordera
+topborderi 67108864 bordera
+borderover 67108864 off
+?

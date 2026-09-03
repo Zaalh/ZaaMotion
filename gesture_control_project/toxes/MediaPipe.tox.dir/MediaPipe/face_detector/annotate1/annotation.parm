@@ -1,0 +1,27 @@
+?
+pageindex 67108864 1
+w 67108864 600
+h 67108864 600
+hmode 67108864 fill
+vmode 67108864 fill
+clickthrough 67108864 on
+allowuishortcuts 67108864 on
+resizecomp 201326609 "" parent.Annotate
+resizewmin 67108864 -10000
+resizewmax 67108864 10000
+resizehmin 67108864 -10000
+resizehmax 67108864 10000
+reposition 67108864 component
+repocomp 201326609 "" me
+borderar 67108880 1 parent.Annotate.par.Borderr
+borderag 67108880 1 parent.Annotate.par.Borderg
+borderab 67108880 1 parent.Annotate.par.Borderb
+borderaalpha 67108864 0
+leftborder 67108864 bordera
+rightborder 67108864 bordera
+bottomborder 67108864 bordera
+topborder 67108864 bordera
+opacity 67108913 1 parent.Annotate.par.Opacity
+align 67108864 verttb
+enablecloning 67108864 off
+?

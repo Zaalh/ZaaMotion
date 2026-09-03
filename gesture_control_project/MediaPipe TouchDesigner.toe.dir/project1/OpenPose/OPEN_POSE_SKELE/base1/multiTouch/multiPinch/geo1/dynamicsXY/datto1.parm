@@ -1,0 +1,11 @@
+?
+dat 67108864 feedback
+rowindexend 201326609 0 "me.inputs[0].numRows - 1"
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+extractcols 67108864 byindex
+colindexstart 67108864 1
+colindexend 201326592 1
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+firstrow 67108864 ignored
+autoexportroot 201326609 "" me.parent()
+?

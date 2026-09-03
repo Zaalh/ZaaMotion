@@ -1,0 +1,7 @@
+COMP:geo
+tags 0 1 toss2d
+tile 1180 345 160 130
+flags =  viewer 1 render on display on pickable on parlanguage 0
+color 0.55 0.55 0.55 
+view 34 0.2 1 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 15 1 1 1 195 787 1 -1 1 1 9 0 0 3 0 1
+end

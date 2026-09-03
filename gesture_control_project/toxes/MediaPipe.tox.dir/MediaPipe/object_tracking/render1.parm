@@ -1,0 +1,5 @@
+?
+geometry 67108913 "" "' '.join([s for s, p in [('rectangles', parent().par.Rectangles), ('lines', parent().par.Lines), ('circles', parent().par.Circles), ('text', parent().par.Text)] if p])"
+resolutionw 67108881 1280 parent().width
+resolutionh 67108881 720 parent().height
+?

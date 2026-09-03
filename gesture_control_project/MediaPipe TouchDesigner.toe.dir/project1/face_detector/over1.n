@@ -1,0 +1,10 @@
+TOP:over
+tile 1725 650 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	point_render/out1
+1 	box_render
+}
+color 0.55 0.55 0.55 
+end

@@ -1,0 +1,6 @@
+?
+const0name 67108896 drag
+const0value 67108913 1 op('in1')['Drag']
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" me.parent()
+?

@@ -1,0 +1,10 @@
+SOP:out
+tile 435 35 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	texture1
+}
+color 0.55 0.55 0.55 
+view 34 0.2 1 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 2.77556e-17 -0 -0 -4.47325 1 15 1 1 1 195 787 1 -1 1 1 9 0 0 3 0 1
+end

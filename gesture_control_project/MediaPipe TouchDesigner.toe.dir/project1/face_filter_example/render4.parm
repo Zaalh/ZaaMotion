@@ -1,0 +1,9 @@
+?
+camera 67108880 cam1 op('cam1').par.Cameraobj
+multicamerahint 67108864 off
+geometry 67108864 geo6
+lights 67108864 light1
+resolutionw 67109425 1280 parent().width parent().width
+resolutionh 67109425 720 parent().height parent().height
+format 67108864 rgba32float
+?

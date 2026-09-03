@@ -1,0 +1,8 @@
+?
+relative 67108864 abs
+start 67108864 1
+end 67108864 1
+shiftstart 67108864 off
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

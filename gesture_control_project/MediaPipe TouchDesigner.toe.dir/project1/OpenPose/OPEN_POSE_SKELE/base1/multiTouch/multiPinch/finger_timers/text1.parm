@@ -1,0 +1,20 @@
+?
+pageindex 67108864 2
+text 67108864 "Finger Timers"
+legacyparsing 67108864 on
+chopvaluereplace 67108864 on
+legacyfontselection 67108864 on
+dispmethod 67108864 scalable
+antialias 67108864 aa8mid
+fontsizex 67108864 9
+positionx 67108864 9
+positiony 67108864 1
+alignx 67108864 left
+fontcolorr 67108864 0.6
+fontcolorg 67108864 0.6
+fontcolorb 67108864 0.6
+resolutionw 67108913 200 parent().par.w
+resolutionh 67108913 20 parent().par.h*.25
+resmult 67108864 off
+inputfiltertype 67108864 mipmap
+?

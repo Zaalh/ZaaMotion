@@ -1,0 +1,11 @@
+CHOP:merge
+tile 2075 -150 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	rename7
+1 	rename3
+2 	constant1
+}
+color 0.55 0.55 0.55 
+end

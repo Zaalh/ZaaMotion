@@ -1,0 +1,6 @@
+CHOP:script
+tile 350 -1825 130 90
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+view 5 -1 1 355.5 -1.5 1.5 4 2 10648 10 0
+end

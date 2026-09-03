@@ -1,0 +1,8 @@
+1
+compinputs
+{
+0 	MediaPipe/face_detectors
+	in1
+	DAT
+}
+end

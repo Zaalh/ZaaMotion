@@ -1,0 +1,8 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+src/mediapipe/** filter=lfs diff=lfs merge=lfs -text
+dist/mediapipe/** filter=lfs diff=lfs merge=lfs -text
+toxes/** filter=lfs diff=lfs merge=lfs -text
+gesture_control_project/toxes/MediaPipe.tox filter=lfs diff=lfs merge=lfs -text
+gesture_control_project/toxes/MediaPipe.tox.dir/MediaPipe/virtualFile.vfs filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text

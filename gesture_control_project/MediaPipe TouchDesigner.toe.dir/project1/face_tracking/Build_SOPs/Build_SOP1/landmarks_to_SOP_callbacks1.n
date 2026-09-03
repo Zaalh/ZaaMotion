@@ -1,0 +1,7 @@
+DAT:text
+tile 0 -775 132 91
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+dock landmarks_to_SOP1
+view 8 0 1 1 1 0 -12.0441 0 0 1 1
+end

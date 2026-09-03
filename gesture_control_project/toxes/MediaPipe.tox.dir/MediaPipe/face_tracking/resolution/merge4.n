@@ -1,0 +1,10 @@
+CHOP:merge
+tile -500 -250 130 90
+flags =  picked on parlanguage 0
+inputs
+{
+0 	datto7
+1 	rename6
+}
+color 0.55 0.55 0.55 
+end

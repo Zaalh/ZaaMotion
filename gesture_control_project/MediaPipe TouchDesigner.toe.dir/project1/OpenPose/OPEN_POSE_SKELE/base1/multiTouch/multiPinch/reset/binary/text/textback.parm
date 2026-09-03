@@ -1,0 +1,16 @@
+?
+sizex 67108913 41 parent().width-2
+sizey 67108913 20.5 parent().height-2
+sizeunit 67108896 pixels
+fillcolorr 67108864 0.23
+fillcolorg 67108864 0.23
+fillcolorb 67108864 0.23
+fillalpha 67108913 1 parent.binary.par.Behavior=='pulse'
+cornerradius 67108864 0.33
+cornerradiusunit 67108864 fraction
+softness 67108864 0.05
+softnessunit 67108864 fraction
+outputresolution 67108864 parpanel
+resolutionw 67108866 48
+resolutionh 67108866 25
+?

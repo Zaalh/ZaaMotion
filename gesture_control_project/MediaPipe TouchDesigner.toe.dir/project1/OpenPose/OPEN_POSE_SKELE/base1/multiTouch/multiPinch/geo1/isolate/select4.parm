@@ -1,0 +1,9 @@
+?
+firstrow 67108864 on
+extractrows 67108864 bynames
+rowindexend 201326609 0 "me.inputs[0].numRows - 1"
+rownames 67108913 parent().path parent(2).path+'/render'
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+colindexend 201326609 0 "me.inputs[0].numCols - 1"
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+?

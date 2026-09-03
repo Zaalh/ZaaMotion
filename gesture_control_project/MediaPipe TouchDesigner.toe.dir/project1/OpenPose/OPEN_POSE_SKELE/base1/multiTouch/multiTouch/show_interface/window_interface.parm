@@ -1,0 +1,9 @@
+?
+winop 67108864 ../..
+title 201326609 "" me
+justifyh 67108864 right
+winoffsetx 67108864 -20
+winoffsety 67108864 40
+dpiscaling 67108864 native
+winopen 67108864 1
+?

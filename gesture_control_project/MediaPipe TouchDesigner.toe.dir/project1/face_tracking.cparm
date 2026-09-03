@@ -1,0 +1,10 @@
+?
+pages 1 Outputs
+772804867 Chops CHOPs 1 1 0 0 1 1 1 2 0 "" "" Outputs 0
+772804867 Points Points 1 1 0 0 1 1 1 2 1 "" "" Outputs 2
+772804867 Sops SOPs 1 1 0 0 1 1 1 2 0 "" "" Outputs 3
+772804867 Blendshapes BlendShapes 1 1 0 0 1 1 1 2 0 "" "" Outputs 6
+772804867 Transformationmatricies "Transformation Matricies" 1 1 0 0 1 1 1 2 0 "" "" Outputs 4
+1846546703 Pointtype "CHOP and Point type" 1 1 0 0 1 1 1 2 0 full "" Outputs 4097 2 full Full openpose OpenPose 1 2 op('./Extract_CHOPs').par.Pointtype
+772935939 Matchtransformationmatricies "Match Transformation Matricies" 1 1 0 0 1 1 1 2 1 "" "" Outputs 5 me.par.Transformationmatricies==1
+?

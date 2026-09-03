@@ -1,0 +1,29 @@
+?
+pages 4 "Web Browser" Audio Settings About
+-1374678780 Address Address 1 1 0 0 1 1 1 2 0 https://www.derivative.ca "" "Web Browser" 0
+772804869 Goback "Go Back" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 4
+772804869 Goforward "Go Forward" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 5
+772804869 Reload "Reload Current Page" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 3
+-1374678780 Javascript JavaScript 1 1 0 0 1 1 1 2 0 "document.body.style.backgroundColor = \"yellow\"" "" "Web Browser" 9
+772804869 Sendjavascript "Send JavaScript" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 10
+772804868 Searchterm "Search Term" 1 1 0 0 1 1 1 2 0 "Web TOP" "" "Web Browser" 7
+772804869 Search Search 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 8
+-1374678769 Searchpage "Search Page" 1 1 0 0 1 1 1 2 0 tdwiki "" "Web Browser" 4097 3 tdwiki "TouchDesigner Wiki" tdforum "TouchDesigner Forum" duckduck DuckDuckGo 6
+772804867 Active Active 1 1 0 0 1 1 1 2 1 "" "" Settings 0
+772804867 Updatewhenloaded "Update Only when Loaded" 1 1 0 0 1 1 1 2 0 "" "" Settings 1
+772804867 Transparent "Transparent Background" 1 1 0 0 1 1 1 2 0 "" "" Settings 2
+772804867 Autorestart "Restart if Process Died" 1 1 0 0 1 1 1 2 0 "" "" Settings 5
+772804869 Restart Restart 1 1 0 0 1 1 1 2 0 "" "" Settings 6
+772804868 Error Error 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 12
+772804868 Errorcode "Error Code" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 13
+-1374678779 Help Help 1 1 0 0 1 1 1 2 0 "" "" About 0
+-1374678780 Httpstatus "HTTP Status" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 11
+772804868 Version Version 1 1 0 0 1 1 1 2 0 "" "" About 1
+772804869 Reloadsrc "Reload Source Page" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 2
+772804867 Changeaddress "Change Address When Navigating" 1 1 0 0 1 1 1 2 0 "" "" "Web Browser" 1
+772804868 Toxsavebuild ".tox Save Build" 1 1 0 0 1 1 1 2 0 "" "" About 2
+1846546703 Audio "Enable Audio" 1 1 0 0 1 1 1 2 0 False "" Audio 4097 3 off Off "system on" "Route to System Audio Out" "audiochop capture" "Route to Audio Web Render CHOPs" 0 2 op('./webrender1').par.audio
+772935937 Volume Volume 1 3 0 0 3 1 1 2 1 "" "" Audio 3 "me.par.Audio == 'audiochop capture'"
+1846677775 Driver Driver 1 1 0 0 1 1 10 2 0 default "" Audio 4097 2 default "default (DirectSound/CoreAudio)" asio ASIO 1 2 op('./audiodevout1').par.driver "me.par.Audio == 'audiochop capture'"
+1846677775 Device Device 1 1 0 0 1 1 1 2 0 default "" Audio 4097 15 default default BlackHole16ch_UID "BlackHole 16ch" BlackHole64ch_UID "BlackHole 64ch" BuiltInSpeakerDevice "MacBook Pro Speakers: MacBook Pro Speakers" CamoAudioDevice_UID "Camo Microphone: Camo Microphone" F4-4E-FD-49-30-07:output "Fosi Audio BT30D PRO" MSLoopbackDriverDevice_UID "Microsoft Teams Audio: Microsoft Teams Audio Device" NDIAudio "NDI Audio" NMAudioDevice_UID "NoMachine Audio Adapter: NoMachine Audio Adapter" NMAudioMicDevice_UID "NoMachine Microphone Adapter: NoMachine Microphone Adapter" ShureVirtualAudioDevice_UID "MOTIV Mix Virtual: MOTIV Mix Virtual Input" com.loom.desktop.audio-device.device LoomAudioDevice com.vbaudio.vbcable:B6E6D02E-CD32-4C95-B60B-2FC2621CA4E0 VB-Cable zoom.us.zoomaudiodevice.001 ZoomAudioDevice ~:AMS2_StackedOutput:0 "Multi-Output Device" 2 2 op('./audiodevout1').par.device "me.par.Audio == 'audiochop capture'"
+?

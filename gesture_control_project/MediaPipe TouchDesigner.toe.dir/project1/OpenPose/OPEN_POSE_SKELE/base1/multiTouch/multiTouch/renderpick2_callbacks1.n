@@ -1,0 +1,7 @@
+DAT:text
+tile 820 -720 198 132
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+dock renderpick1
+view 8 0 1 1 1 0 -5.2635 0 0 1 1
+end

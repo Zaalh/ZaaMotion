@@ -1,0 +1,9 @@
+CHOP:null
+tile 2605 -545 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	math5
+}
+color 0.55 0.55 0.55 
+end

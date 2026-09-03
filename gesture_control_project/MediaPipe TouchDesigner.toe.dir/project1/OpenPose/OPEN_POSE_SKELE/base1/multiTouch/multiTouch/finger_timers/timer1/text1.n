@@ -1,0 +1,9 @@
+TOP:text
+tile 955 48 130 105
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	rotate_timer
+}
+color 0.55 0.55 0.55 
+end

@@ -1,0 +1,8 @@
+?
+reset 67109395 0 op('keyboardin1')['k1'] parent().par.Reset
+netaddress 67108864 ws://localhost
+port 67109379 443 parent().par.Mediapipeport
+callbacks 67108864 websocket1_callbacks
+fromop 201326609 "" parent()
+maxlines 67108864 1
+?

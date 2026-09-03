@@ -1,0 +1,6 @@
+?
+comp 67108864 ../..
+collisioninfo 67108864 on
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" parent()
+?

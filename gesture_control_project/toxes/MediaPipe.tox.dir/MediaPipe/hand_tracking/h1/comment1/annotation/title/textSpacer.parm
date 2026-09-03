@@ -1,0 +1,35 @@
+?
+pageindex 67108864 3
+fieldmultiline 67108864 off
+fieldfocus 67108864 ../focusOrder
+x 67108864 10
+y 67108864 10
+h 67108881 30 "op('./text').par.fontsizex * 1.1"
+hmode 67108864 fill
+leftoffset 67108880 0 "2 + me.height/5"
+rightoffset 67108880 0 -me.par.leftoffset
+vmode 67108864 fill
+bottomanchor 67108864 1
+vorigin 67108864 1
+allowuishortcuts 67108864 on
+resizecomp 201326624 ""
+resizewmin 67108864 -10000
+resizewmax 67108864 10000
+resizehmin 67108864 -10000
+resizehmax 67108864 10000
+repocomp 201326608 "" me
+repositionxmin 67108864 -10000
+repositionxmax 67108864 10000
+repositionymin 67108864 -10000
+repositionymax 67108864 10000
+bgcolorr 67108864 1
+bgcolorg 67108864 0
+bgcolorb 67108864 0
+top 67108864 ./text
+topfill 67108864 vertical
+borderar 67108864 0.498039
+borderag 67108864 0.866667
+borderab 67108864 1
+borderover 67108864 off
+justifyh 67108864 right
+?

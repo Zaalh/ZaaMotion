@@ -1,0 +1,6 @@
+?
+type 67108864 clamp
+min 67108864 0
+max 67108864 180
+autoexportroot 201326609 "" parent()
+?

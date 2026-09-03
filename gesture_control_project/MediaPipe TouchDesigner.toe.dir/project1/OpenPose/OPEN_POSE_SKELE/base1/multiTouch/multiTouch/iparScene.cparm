@@ -1,0 +1,9 @@
+?
+pages 1 Internal
+772804865 Tx Tx 1 1 0 -20 1 1 20 2 0 "" "" Internal 0
+772804865 Ty Ty 1 1 0 -20 1 1 20 2 0 "" "" Internal 1
+-1374678783 Dragminx "Drag Min X" 1 1 0 0 1 1 1 2 0 "" "" Internal 2
+772804865 Dragmaxx "Drag Max X" 1 1 0 0 1 1 1 2 0 "" "" Internal 4
+772804865 Dragminy "Drag Min Y" 1 1 0 0 1 1 1 2 0 "" "" Internal 3
+772804865 Dragmaxy "Drag Max Y" 1 1 0 0 1 1 1 2 0 "" "" Internal 5
+?

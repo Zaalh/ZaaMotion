@@ -1,0 +1,5 @@
+?
+channames 67108864 "chan1 chan2"
+renameto 67108864 "x y"
+autoexportroot 201326609 "" parent()
+?

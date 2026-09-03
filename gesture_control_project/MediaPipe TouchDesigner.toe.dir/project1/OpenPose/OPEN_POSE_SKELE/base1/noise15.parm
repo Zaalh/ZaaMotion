@@ -1,0 +1,11 @@
+?
+period 67108881 0.64 parent.openpose.par.Period
+rough 67108864 0.195
+amp 67108913 10 parent.openpose.par.Amp*10
+tx 67108864 0
+ty 67108864 0
+tz 67108881 0 absTime.seconds*20
+channelname 67108864 "x y "
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" parent()
+?

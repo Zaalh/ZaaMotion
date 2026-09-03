@@ -1,0 +1,9 @@
+?
+active 67109379 on parent.WebBrowser.par.Active
+fromop 201326609 "" parent()
+panels 201326609 "" parent.WebBrowser
+panelvalue 67108864 "lselect mselect rselect wheel insideu insidev key"
+offtoon 67108864 off
+valuechange 67108864 on
+defaultreadencoding 67108864 cp1252
+?

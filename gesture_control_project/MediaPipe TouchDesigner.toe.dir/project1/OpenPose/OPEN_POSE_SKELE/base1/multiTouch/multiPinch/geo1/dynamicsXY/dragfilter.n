@@ -1,0 +1,14 @@
+CHOP:filter
+tile 2015 -685 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	deltay_per_deltav
+}
+exports
+{
+trigger_rise
+}
+
+color 0.55 0.55 0.55 
+end

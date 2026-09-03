@@ -1,0 +1,9 @@
+CHOP:rename
+tile 0 300 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	datto8
+}
+color 0.55 0.55 0.55 
+end

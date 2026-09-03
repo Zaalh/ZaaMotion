@@ -1,0 +1,7 @@
+?
+extractrows 67108864 byindex
+rowindexend 201326641 10 parent().par.Totalobjects
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+colindexend 201326609 0 "me.inputTable.numCols - 1"
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+?

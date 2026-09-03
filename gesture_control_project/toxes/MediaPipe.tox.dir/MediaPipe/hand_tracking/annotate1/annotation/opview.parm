@@ -1,0 +1,15 @@
+?
+pageindex 67108864 6
+h 67108913 300 "parent().height - (1-parent(2).par.Opviewerfillbodytitle) * parent.Annotate.par.Titleheight"
+layer 67108912 -1 "1 if parent.Annotate.par.Opviewerinteractive and not parent.Annotate.Editing else -1"
+hmode 67108896 fill
+alignallow 67108896 ignoremargin
+display 67108913 on "parent.Annotate.par.Opviewerdisplay and parent.Annotate.par.Opviewer and parent.Annotate.par.Mode == 'annotate'"
+clickthrough 67108896 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+borderover 67108864 off
+crop 67108896 on
+iop1shortcut 67108896 ""
+iop1op 67108896 ""
+?

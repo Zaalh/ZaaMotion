@@ -1,0 +1,8 @@
+?
+panel 67108864 ..
+mouse 67108864 on
+doubleclickthresh 67108864 0.333
+callbacks 67108864 mtouchin1_script
+fromop 201326609 "" me.parent()
+language 67108864 text
+?

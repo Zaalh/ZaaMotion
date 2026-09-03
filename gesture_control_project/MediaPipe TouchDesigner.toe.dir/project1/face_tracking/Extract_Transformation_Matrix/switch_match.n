@@ -1,0 +1,10 @@
+CHOP:switch
+tile 1200 -1825 130 90
+flags =  current on viewer 1 parlanguage 0
+inputs
+{
+0 	rename1
+1 	transform
+}
+color 0.55 0.55 0.55 
+end

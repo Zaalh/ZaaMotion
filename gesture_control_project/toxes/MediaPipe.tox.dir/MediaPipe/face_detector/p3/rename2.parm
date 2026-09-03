@@ -1,0 +1,4 @@
+?
+renameto 67108913 "f'{parent().name}:left_eye {parent().name}:right_eye {parent().name}:nose_tip {parent().name}:mouth {parent().name}:left_ear {parent().name}:right_ear'" "f'{parent().name}:left_eye:y {parent().name}:right_eye:y {parent().name}:nose_tip:y {parent().name}:mouth:y {parent().name}:left_ear:y {parent().name}:right_ear:y'"
+autoexportroot 201326609 "" parent()
+?

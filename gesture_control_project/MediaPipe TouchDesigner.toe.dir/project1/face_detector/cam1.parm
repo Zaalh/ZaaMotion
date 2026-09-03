@@ -1,0 +1,12 @@
+?
+pageindex 67108864 2
+tx 67109392 640 "op('resolution')['width'] / 2" "op('resolution')['width'] / 2"
+ty 67109392 360 "op('resolution')['height'] / -2" "op('resolution')['height'] / 2"
+tz 67108864 10
+projection 67108864 ortho
+orthowidth 67108864 1
+far 67108864 131
+winx 67108880 0 "op('resolution')['width'] / 2"
+winy 67108880 -1280 "op('resolution')['height'] / -2"
+winsize 67108864 1280
+?

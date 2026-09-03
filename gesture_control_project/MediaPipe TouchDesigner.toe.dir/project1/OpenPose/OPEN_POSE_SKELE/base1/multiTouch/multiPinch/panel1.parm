@@ -1,0 +1,5 @@
+?
+component 201326609 "" me.parent()
+select 67108864 inside[uv]
+autoexportroot 201326609 "" me.parent()
+?

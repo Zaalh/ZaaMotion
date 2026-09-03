@@ -1,0 +1,7 @@
+?
+pageindex 67108864 7
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+borderover 67108864 off
+Build 67109443 0 op('./execute1').par.createpulse
+?

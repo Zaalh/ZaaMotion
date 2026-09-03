@@ -1,0 +1,8 @@
+?
+active 67108913 on "parent.WebBrowser.par.Audio == 'audiochop capture'"
+driver 67109379 default parent.WebBrowser.par.Driver
+device 67109379 default parent.WebBrowser.par.Device
+volume 67109379 1 parent.WebBrowser.par.Volume
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

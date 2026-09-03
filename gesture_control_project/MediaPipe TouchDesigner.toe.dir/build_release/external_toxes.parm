@@ -1,0 +1,15 @@
+?
+activecook 67108864 always
+component 67108864 /
+limitmaxdepth 67108864 off
+tops 67108864 off
+chops 67108864 off
+sops 67108864 off
+mats 67108864 off
+dats 67108864 off
+parnamefilter 67108864 externaltox
+parnondefaultonly 67108864 on
+typecol 67108864 off
+pathcol 67108864 on
+callbacks 67108864 opfind2_callbacks
+?

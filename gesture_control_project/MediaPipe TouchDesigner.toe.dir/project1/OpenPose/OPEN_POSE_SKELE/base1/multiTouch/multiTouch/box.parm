@@ -1,0 +1,9 @@
+?
+updatecs 67108864 on
+kinstate 67108864 static
+shape 67108864 compound
+friction 67108864 0
+rest 67108864 0.847
+instanceorder 67108864 worldinstance
+material 67108864 ./phong1
+?

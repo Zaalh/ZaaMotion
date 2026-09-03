@@ -1,0 +1,7 @@
+DAT:text
+tile 448 -516 124 72
+flags =  viewer 1 showDocked off parlanguage 0
+color 0.55 0.55 0.55 
+dock mtouchin1
+view 8 0 1 1 1 0 0 0 0 1 1
+end

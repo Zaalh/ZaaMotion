@@ -1,0 +1,6 @@
+COMP:environment
+tile 500 -150 160 130
+flags =  picked on parlanguage 0
+color 0.55 0.55 0.55 
+view 34 0.2 1 1 0 0 1 -1 1 -1 1 -1 1 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 -0 -0 -4.0616 1 15 1 1 1 195 4883 1 -1 1 1 9 0 0 3 0 1
+end

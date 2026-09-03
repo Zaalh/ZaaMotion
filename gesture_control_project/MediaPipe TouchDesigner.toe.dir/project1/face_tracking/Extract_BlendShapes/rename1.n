@@ -1,0 +1,10 @@
+CHOP:rename
+tile 350 -2300 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	blendShapes
+}
+color 0.55 0.55 0.55 
+view 5 -1 1 0.0454546 -1.5 1.5 4 2 10648 10 0
+end

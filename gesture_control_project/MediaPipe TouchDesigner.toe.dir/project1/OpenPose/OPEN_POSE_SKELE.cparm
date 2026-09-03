@@ -1,0 +1,12 @@
+?
+pages 2 Custom About
+1846546703 Poseselect "Select Pose" 1 1 0 0 1 1 1 2 0 default "" Custom 4097 7 default Default tpose-a "T-Pose A" tpose-b "T-Pose B" sit-a "Sit A - Indian Style" lying-a "Lying A - On Back" portrait-a "Portrait A" portrait-b "Portrait B" 0 2 op('./base1/script_joints').par.Poseselect
+-1374678783 Amp Amplitude 1 1 0 0 1 1 10 2 1 "" "" Custom 1
+772804865 Period Period 1 3 0.0001 0.0001 1 1 10 2 1 "" "" Custom 2
+-1374678783 Effect Filter 1 1 0 0 1 1 1 2 1 "" "" Custom 3
+-1374670079 T "Lookup Translate" 1 1 0 0 1 1 1 1 0 0 1 1 1 1 0 0 1 1 1 2 0 "" "" 2 0 "" "" 2 0 "" "" Custom 4
+772804868 Txversion Version 1 1 0 0 1 1 1 2 0 "" "" About 5
+772804868 Txdate Date 1 1 0 0 1 1 1 2 0 "" "" About 6
+772804869 Txopenaboutme "About Me" 1 1 0 0 1 1 1 2 0 "" "" About 7
+772804868 Txheader "" 1 1 0 0 1 1 1 2 0 "" "" About 1
+?

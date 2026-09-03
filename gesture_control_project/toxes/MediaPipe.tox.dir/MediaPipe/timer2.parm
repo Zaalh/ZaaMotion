@@ -1,0 +1,10 @@
+?
+cycle 67108864 on
+cyclelimit 67108864 off
+callbacks 67108864 timer2_callbacks
+exttcop 201326609 "" tdu.Timecode()
+rate 201326609 60 me.time.rate
+timeslice 67108864 on
+exportmethod 67108864 datname
+autoexportroot 201326609 "" parent()
+?

@@ -1,0 +1,6 @@
+?
+const0name 67108896 select
+const0value 67108913 0 parent().par.Select
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" me.parent()
+?

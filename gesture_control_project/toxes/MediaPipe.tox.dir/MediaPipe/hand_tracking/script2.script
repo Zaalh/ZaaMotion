@@ -1,0 +1,28 @@
+1
+{
+   rate = 60
+   start = 0
+   tracklength = 1
+   tracks = 5
+   {
+      name = x
+      data_rle = 0 
+   }
+   {
+      name = y
+      data_rle = 0 
+   }
+   {
+      name = z
+      data_rle = 0 
+   }
+   {
+      name = rotation
+      data_rle = 0 
+   }
+   {
+      name = distance
+      data_rle = 0 
+   }
+
+}

@@ -1,0 +1,10 @@
+?
+y 67108913 54 parent().par.h*.75
+w 67108913 200 parent().par.w
+h 67108913 20 parent().par.h*.25
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108864 text1
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+?

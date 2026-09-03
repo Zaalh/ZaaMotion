@@ -1,0 +1,6 @@
+?
+wlength 67108864 5
+rate 201326609 60 me.time.rate
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

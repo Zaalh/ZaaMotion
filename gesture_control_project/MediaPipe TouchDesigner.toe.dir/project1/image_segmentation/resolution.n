@@ -1,0 +1,10 @@
+TOP:switch
+tile 0 500 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	original_video
+1 	background
+}
+color 0.55 0.55 0.55 
+end

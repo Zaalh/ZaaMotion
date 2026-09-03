@@ -1,0 +1,11 @@
+?
+pageindex 67108864 3
+limitmaxdepth 67108864 off
+parnamefilter 67108864 parentshortcut
+parvaluefilter 67108864 Disc
+namecol 67108864 off
+typecol 67108864 off
+pathcol 67108864 on
+callbacks 67108864 opfind1_callbacks
+language 67108864 text
+?

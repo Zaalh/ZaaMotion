@@ -1,0 +1,23 @@
+?
+layer 67108864 1
+hmode 67108864 fill
+vmode 67108864 fill
+alignallow 67108864 ignoremargin
+display 67108913 on "not parent.Annotate.Editing"
+cursor 67108864 arrowAll
+clickthrough 67108913 on "op('titleText').panel.focus or op('../body/bodyText').panel.focus"
+allowuishortcuts 67108864 on
+resizecomp 201326641 "" parent.Annotate
+resizewmin 67108864 -100000
+resizewmax 67108864 100000
+resizehmin 67108864 -100000
+resizehmax 67108864 100000
+reposition 67108913 off "2 if not parent.Annotate.Editing else 0"
+repocomp 201326609 "" parent.Annotate
+repositionxmin 67108864 -2e+06
+repositionxmax 67108864 2e+06
+repositionymin 67108864 -2e+06
+repositionymax 67108864 2e+06
+borderover 67108864 off
+Coveredop 67108928 titleText
+?

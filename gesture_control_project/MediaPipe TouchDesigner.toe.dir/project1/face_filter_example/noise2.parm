@@ -1,0 +1,12 @@
+?
+pageindex 67108864 1
+type 67108864 simplex4d
+period 67108864 2
+offset 67108864 0
+mono 67108864 off
+tx 67108864 0
+ty 67108864 0
+tz 67108881 0 absTime.seconds*.3
+t4d 67108913 0 (1+op('select1')['jawOpen'][0]*.4)
+s4d 67108864 0
+?

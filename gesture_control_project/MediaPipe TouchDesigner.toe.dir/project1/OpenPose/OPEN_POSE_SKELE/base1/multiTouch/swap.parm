@@ -1,0 +1,46 @@
+?
+pageindex 67108864 8
+buttontype 67109122 momentary
+w 67108864 60
+h 67108864 30
+bottomanchor 67108864 1
+vorigin 67108864 1
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67109137 0 me.par.Bgcolorr
+bgcolorg 67109137 0 me.par.Bgcolorg
+bgcolorb 67109137 0 me.par.Bgcolorb
+bgalpha 67109137 0 me.par.Bgcolora
+top 67109120 ./icon
+topfill 67109120 off
+topsmoothness 67108864 mipmap
+borderar 67108864 0.45
+borderag 67108864 0.45
+borderab 67108864 0.45
+borderaalpha 67108913 1 me.panel.rollover
+leftborder 67108864 bordera
+rightborder 67108864 bordera
+bottomborder 67108864 bordera
+topborder 67108864 bordera
+crop 67109120 on
+ext0object 67109120 ""
+parentshortcut 67109120 binary
+iop0shortcut 67109120 Binary
+iop0op 67109120 ./iparBinary
+clone 67109137 "" "'' if op('/gal/binaryB')==None  else '/gal/binaryB'"
+Label 67109056 Binary
+Value1 67109443 0 parent().par.Swap
+Behavior 67108928 toggledown
+Labellocate 67109056 left
+Labelwidth 67109056 0
+Labelalign 67109056 left
+Fontsize 67109056 12
+Texton 67108928 Swap
+Textoff 67108928 Swap
+Icontopon 67109056 ""
+Icontopoff 67109056 ""
+Icontoponroll 67109056 ""
+Icontopoffroll 67109056 ""
+Mappable 67108928 off
+Push1 67109056 off
+?

@@ -1,0 +1,7 @@
+COMP:actor
+tags 0 1 grabable
+tile 810 0 160 130
+flags =  viewer 1 render on display on pickable on parlanguage 0
+color 0.55 0.55 0.55 
+view 28 0.2 1 1 0 0 1 0 0 1 7.8 0.3 0 1 5.96046e-08 -5.96046e-08 0 -5.96046e-08 1 -2.18376e-22 0 5.96046e-08 3.55271e-15 1 0 -7.8 -0.3 -3.10534 1 16 1 1 1 203 4883 1 -1 1 1 11 0 0 0 3 0 1
+end

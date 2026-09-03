@@ -1,0 +1,10 @@
+DAT:merge
+tile 2075 -225 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	chopto1
+1 	objects
+}
+color 0.55 0.55 0.55 
+end

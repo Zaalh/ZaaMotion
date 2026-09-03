@@ -1,0 +1,6 @@
+?
+file 201326609 "" "app.samplesFolder + '/Map/Butterfly1.tif'"
+index 201326609 0 me.time.frame
+timecodeop 201326609 "" tdu.Timecode()
+premultrgbbyalpha 67108864 off
+?

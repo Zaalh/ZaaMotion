@@ -1,0 +1,9 @@
+?
+period 67108864 7.98
+amp 67108864 4
+offset 67108864 -4.2
+channelname 67108864 "x y "
+rate 201326609 60 me.time.rate
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

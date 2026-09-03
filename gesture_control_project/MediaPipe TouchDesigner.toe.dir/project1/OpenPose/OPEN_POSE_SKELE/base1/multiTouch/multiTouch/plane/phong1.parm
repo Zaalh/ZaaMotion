@@ -1,0 +1,43 @@
+?
+diffr 67108864 0.906
+diffg 67108864 0.906
+diffb 67108864 0.906
+ambr 67108864 0.7
+ambg 67108864 0.7
+ambb 67108864 0.7
+specr 67108864 1
+specg 67108864 1
+specb 67108864 1
+emitr 67108864 0.7
+emitg 67108864 0.7
+emitb 67108864 0.7
+constantr 67108864 0.286
+constantg 67108864 0.286
+constantb 67108864 0.286
+shininess 67108864 58
+colormap 67108864 level1
+rimlight0colorr 67108864 0.7
+rimlight0colorg 67108864 0.7
+rimlight0colorb 67108864 0.7
+darknessemitcolorr 67108864 0.7
+darknessemitcolorg 67108864 0.5
+darknessemitcolorb 67108864 1
+skelrootpath 201326609 "" me.parent()
+legacyalphabehavior 67108864 on
+rimlight1enable 67108864 off
+rimlight1map 67108864 ""
+rimlight1mapextendu 67108864 repeat
+rimlight1mapextendv 67108864 repeat
+rimlight1mapextendw 67108864 repeat
+rimlight1mapfilter 67108864 mipmaplinear
+rimlight1mapanisotropy 67108864 off
+rimlight1mapcoord 67108864 uv0
+rimlight1mapcoordinterp 67108864 perspectivecorrect
+rimlight1colorr 67108864 0.7
+rimlight1colorg 67108864 0.7
+rimlight1colorb 67108864 0.7
+rimlight1center 67108864 90
+rimlight1width 67108864 0.5
+rimlight1strength 67108864 1
+rimlight1strengthramp 67108864 ""
+?

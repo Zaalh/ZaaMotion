@@ -1,0 +1,7 @@
+?
+outputtype 67108864 log
+panel 67108864 ..
+mouse 67108864 on
+callbacks 67108864 mtouchin2_callbacks
+fromop 201326609 "" parent()
+?

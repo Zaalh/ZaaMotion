@@ -1,0 +1,26 @@
+?
+pageindex 67108864 1
+layer 67108864 -2
+hmode 67108864 fill
+vmode 67108864 fill
+alignallow 67108864 ignore
+enable 67108864 off
+clickthrough 67108864 on
+allowuishortcuts 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108864 ./rectangle
+borderar 67108913 1 "parent.Annotate.TitleColor[0] + 0.1"
+borderag 67108913 1 "parent.Annotate.TitleColor[1] + 0.1"
+borderab 67108913 1 "parent.Annotate.TitleColor[2] + 0.1"
+borderaalpha 67108913 1 parent.Annotate.Editing
+leftborder 67108864 bordera
+leftborderi 67108864 bordera
+rightborder 67108864 bordera
+rightborderi 67108864 bordera
+bottomborder 67108864 bordera
+bottomborderi 67108864 bordera
+topborder 67108864 bordera
+topborderi 67108864 bordera
+align 67108864 verttb
+?

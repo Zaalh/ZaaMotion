@@ -1,0 +1,10 @@
+CHOP:cross
+tile 1995 -155 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	friction_stop
+1 	override_speed
+}
+color 0.55 0.55 0.55 
+end

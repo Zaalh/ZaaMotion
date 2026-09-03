@@ -1,0 +1,14 @@
+?
+pageindex 67108864 1
+w 67108864 1280
+h 67108864 720
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108864 ./out1
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+ext0object 67108864 op('./iparScene').par
+ext0name 67108864 iScene
+iop0shortcut 67108864 Scene
+iop0op 67108864 ./iparScene
+?

@@ -1,0 +1,9 @@
+?
+type 67108864 box
+width 67108913 0.3 parent().par.Grabcross
+spike 67108864 0.1
+ramprate 201326609 60 me.time.rate
+speedcoeff 67108864 0
+timeslice 67108864 on
+autoexportroot 201326609 "" me.parent()
+?

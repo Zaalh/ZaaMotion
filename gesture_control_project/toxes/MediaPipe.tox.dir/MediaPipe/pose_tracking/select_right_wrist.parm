@@ -1,0 +1,5 @@
+?
+channames 67108864 right_wrist*
+renameto 67108864 "tx ty tz"
+autoexportroot 201326609 "" parent()
+?

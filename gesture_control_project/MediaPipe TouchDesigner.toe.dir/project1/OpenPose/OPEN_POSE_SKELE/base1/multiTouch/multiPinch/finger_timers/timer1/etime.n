@@ -1,0 +1,5 @@
+DAT:select
+tile 725 225 130 90
+flags =  picked on current on viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+end

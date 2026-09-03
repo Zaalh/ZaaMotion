@@ -1,0 +1,20 @@
+1
+{
+   rate = 60
+   start = 0
+   tracklength = 1
+   tracks = 3
+   {
+      name = detectTime
+      data_rle = 97 
+   }
+   {
+      name = drawTime
+      data_rle = 1 
+   }
+   {
+      name = sourceFrameRate
+      data_rle = 30 
+   }
+
+}

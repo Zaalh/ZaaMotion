@@ -1,0 +1,38 @@
+?
+pageindex 67108864 1
+text 67108913 Derivative "parent().par.Label if parent().par.Labellocate!='none' else ''"
+type 67108864 multiline
+legacyfontselection 67108864 on
+scaletofit 67108864 onlyshrink
+fontsize 67108898 20
+fontcolorr 67108864 0.6
+fontcolorg 67108864 0.6
+fontcolorb 67108864 0.6
+textoffsetx 67108866 0
+textoffsety 67108864 0
+textpaddingl 67108864 5
+textpaddingr 67108864 5
+textpaddingb 67108864 3
+textpaddingt 67108864 3
+alignx 67108866 center
+x 67108866 0
+w 67108898 400
+h 67108898 300
+layer 67108864 1
+display 67108913 on "parent().par.Labellocate != 'none'"
+clickthrough 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67108864 0.17
+bgcolorg 67108864 0.17
+bgcolorb 67108864 0.17
+bgalpha 67108864 1
+borderar 67108864 0.17
+borderag 67108864 0.17
+borderab 67108864 0.17
+bottomborder 67108864 bordera
+bottomborderi 67108864 bordera
+topborder 67108864 bordera
+topborderi 67108864 bordera
+borderover 67108864 off
+?

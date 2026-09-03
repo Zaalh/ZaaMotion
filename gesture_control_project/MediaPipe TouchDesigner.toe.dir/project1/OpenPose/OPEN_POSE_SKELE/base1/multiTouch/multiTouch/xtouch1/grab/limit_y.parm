@@ -1,0 +1,7 @@
+?
+type 67108864 clamp
+min 67108913 -1 ipar.Scene.Dragminy
+max 67108913 1 ipar.Scene.Dragmaxy
+scope 67108864 ty
+autoexportroot 201326609 "" parent()
+?

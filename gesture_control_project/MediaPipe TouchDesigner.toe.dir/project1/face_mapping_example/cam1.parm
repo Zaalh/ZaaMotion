@@ -1,0 +1,9 @@
+?
+tx 67108864 0.5
+ty 67108864 0.5
+tz 67108864 5
+forwarddir 201326592 negz
+projection 201326592 ortho
+orthowidth 67108864 1
+far 67108864 10
+?

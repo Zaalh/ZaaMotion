@@ -1,0 +1,6 @@
+COMP:container
+v 788.083 449.919 0.840925
+tile 2000 350 148 102
+flags =  parlanguage 0
+color 0.55 0.55 0.55 
+end

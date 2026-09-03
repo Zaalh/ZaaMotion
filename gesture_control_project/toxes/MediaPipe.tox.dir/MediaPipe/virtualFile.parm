@@ -1,0 +1,13 @@
+?
+pageindex 67108864 3
+ext0object 67108864 op('./VirtualFileExt').module.VirtualFileExt(me)
+ext0promote 67108864 on
+parentshortcut 67108864 vfs
+loadondemand 67108864 on
+Filesource 67108944 "" dist/index.html
+Virtualpath 67109201 "" "op('./out1')[me.par.Virtualfileindex + 1,'virtualPath'] or ''"
+Version 67109184 4.0.1
+Removeallbeforeadds 67108928 off
+Autoincrementname 67108928 on
+Toxsavebuild 67109184 2022.21870
+?

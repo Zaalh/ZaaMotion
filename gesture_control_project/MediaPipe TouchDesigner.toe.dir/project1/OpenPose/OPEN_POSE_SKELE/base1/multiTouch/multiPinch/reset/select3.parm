@@ -1,0 +1,4 @@
+?
+chops 67108913 "" str(parent().par.Panel)+'/out1'
+autoexportroot 201326609 "" me.parent()
+?

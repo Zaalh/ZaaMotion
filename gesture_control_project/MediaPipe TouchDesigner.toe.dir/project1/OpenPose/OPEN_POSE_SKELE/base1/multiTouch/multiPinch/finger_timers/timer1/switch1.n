@@ -1,0 +1,15 @@
+TOP:switch
+tile 1360 70 130 105
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	text1
+1 	level1
+}
+exports
+{
+get_select
+}
+
+color 0.55 0.55 0.55 
+end

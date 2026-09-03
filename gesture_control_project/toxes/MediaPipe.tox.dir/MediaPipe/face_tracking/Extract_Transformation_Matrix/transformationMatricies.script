@@ -1,0 +1,72 @@
+1
+{
+   rate = 60
+   start = 0
+   tracklength = 1
+   tracks = 16
+   {
+      name = m00
+      data_rle = 0.999472 
+   }
+   {
+      name = m10
+      data_rle = -0.0146806 
+   }
+   {
+      name = m20
+      data_rle = -0.0289932 
+   }
+   {
+      name = m30
+      data_rle = 0 
+   }
+   {
+      name = m01
+      data_rle = 0.0180026 
+   }
+   {
+      name = m11
+      data_rle = 0.992867 
+   }
+   {
+      name = m21
+      data_rle = 0.117857 
+   }
+   {
+      name = m31
+      data_rle = 0 
+   }
+   {
+      name = m02
+      data_rle = 0.0270562 
+   }
+   {
+      name = m12
+      data_rle = -0.118316 
+   }
+   {
+      name = m22
+      data_rle = 0.992607 
+   }
+   {
+      name = m32
+      data_rle = 0 
+   }
+   {
+      name = m03
+      data_rle = -4.28765 
+   }
+   {
+      name = m13
+      data_rle = -2.90264 
+   }
+   {
+      name = m23
+      data_rle = -28.532 
+   }
+   {
+      name = m33
+      data_rle = 1 
+   }
+
+}

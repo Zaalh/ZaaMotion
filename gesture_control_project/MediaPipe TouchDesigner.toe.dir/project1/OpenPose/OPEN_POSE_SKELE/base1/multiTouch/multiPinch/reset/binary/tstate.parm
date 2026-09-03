@@ -1,0 +1,4 @@
+?
+expr0expr 201326641 0 "me.inputVal + 2 * parent().panel.rollover"
+autoexportroot 201326609 "" me.parent()
+?

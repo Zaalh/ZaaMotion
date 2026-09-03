@@ -1,0 +1,10 @@
+CHOP:math
+tile 875 100 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	flip_y1
+}
+color 0.05 0.05 0.5 
+view 5 -1 1 0.034375 -1.5 1.5 4 2 10648 20 0
+end

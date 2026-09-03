@@ -1,0 +1,8 @@
+?
+sizex 67108913 1 "op(parent().par.Panel).par.w / parent().par.Panpergeo"
+sizey 67108913 1 "op(parent().par.Panel).par.h / parent().par.Panpergeo"
+tx 67108913 0 "-.5*(float(parent().par.Alignx)-1) * op(parent().par.Panel).par.w / parent().par.Panpergeo"
+ty 67108913 0 "-.5*(float(parent().par.Aligny)-1) * op(parent().par.Panel).par.h / parent().par.Panpergeo"
+tz 67108896 0
+reverseanchors 67108864 on
+?

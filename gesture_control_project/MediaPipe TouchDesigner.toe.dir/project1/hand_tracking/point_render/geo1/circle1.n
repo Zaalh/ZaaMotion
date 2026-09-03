@@ -1,0 +1,6 @@
+SOP:circle
+tile -50 -25 130 90
+flags =  current on viewer 1 render on parlanguage 0
+color 0.55 0.55 0.55 
+view 29 0.2 1 1 0 0 1 0 0 1 0.111111 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 -0.213368 1 16 1 1 1 195 4883 1 -1 1 1 11 0 0 0 4 0 1
+end

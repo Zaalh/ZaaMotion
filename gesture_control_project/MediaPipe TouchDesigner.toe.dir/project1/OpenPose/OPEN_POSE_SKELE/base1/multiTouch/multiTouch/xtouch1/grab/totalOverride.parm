@@ -1,0 +1,7 @@
+?
+const0name 67108864 tx
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" me.parent()
+const1name 67108864 ty
+const1value 67108864 0
+?

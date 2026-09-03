@@ -1,0 +1,9 @@
+TOP:limit
+tile -1025 950 130 90
+flags =  parlanguage 0
+inputs
+{
+0 	math7
+}
+color 0.55 0.55 0.55 
+end

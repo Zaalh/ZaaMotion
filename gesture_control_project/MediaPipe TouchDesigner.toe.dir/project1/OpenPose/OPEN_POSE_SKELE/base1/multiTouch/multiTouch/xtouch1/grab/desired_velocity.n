@@ -1,0 +1,14 @@
+CHOP:math
+tile 3435 405 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	desired_displacement
+}
+exports
+{
+time_slice
+}
+
+color 0.55 0.55 0.55 
+end

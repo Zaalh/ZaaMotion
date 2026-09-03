@@ -1,0 +1,9 @@
+TOP:out
+tile -915 2595 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	limit1
+}
+color 0.55 0.55 0.55 
+end

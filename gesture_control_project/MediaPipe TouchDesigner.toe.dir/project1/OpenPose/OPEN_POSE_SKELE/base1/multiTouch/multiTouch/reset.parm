@@ -1,0 +1,11 @@
+?
+pageindex 67108864 5
+tx 67108864 -8
+ty 67108864 4.9
+tz 67108864 0
+scale 67108864 2
+instancerottoforward 67108864 posz
+instanceorder 67108864 worldinstance
+instancecolorpremult 67108864 alreadypremult
+material 67108864 ./phong1
+?

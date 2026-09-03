@@ -1,0 +1,13 @@
+?
+dat 67108864 ../../renderpick
+extractrows 67108864 byindex
+rowindexstart 67108913 0 parent().digits
+rowindexend 201326609 0 me.par.rowindexstart
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+extractcols 67108864 byname
+colnamestart 67108864 elapsedtime
+colnameend 67108864 elapsedtime
+colindexend 201326609 0 "me.inputs[0].numCols - 1"
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+language 67108864 text
+?

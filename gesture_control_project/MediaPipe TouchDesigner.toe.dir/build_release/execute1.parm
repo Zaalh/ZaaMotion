@@ -1,0 +1,6 @@
+?
+fromop 201326609 "" parent()
+createpulse 67108881 0 op('keyboardin1')['kb']
+syncfile 67108864 on
+language 67108864 python
+?

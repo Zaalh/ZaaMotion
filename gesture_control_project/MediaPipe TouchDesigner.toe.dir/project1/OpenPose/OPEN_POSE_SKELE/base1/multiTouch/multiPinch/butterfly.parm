@@ -1,0 +1,23 @@
+?
+pageindex 67108864 7
+tx 67108881 6.98281 op('./pos')['x','position']
+ty 67108881 6.98281 op('./pos')['y','position']
+tz 67108864 0.6
+rx 67108864 0
+ry 67108864 0
+rz 67108864 -90
+sx 67108864 1.5
+sy 67108864 1.5
+sz 67108864 1.5
+instancerottoforward 67108864 posz
+instancecolorpremult 67108864 alreadypremult
+material 67108864 ./phong1
+clone 67108864 geo1
+Resetposx 67108928 1.9
+Resetposy 67108928 -3.8
+Texture 67108928 butterfly_
+Touchscale 67108928 off
+Resetrz 67108928 -90
+Resetscale 67108928 1
+Dposduv 67108928 24
+?

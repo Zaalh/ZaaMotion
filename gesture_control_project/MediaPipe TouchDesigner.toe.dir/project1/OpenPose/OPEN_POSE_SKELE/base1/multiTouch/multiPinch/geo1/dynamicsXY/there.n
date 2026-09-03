@@ -1,0 +1,9 @@
+CHOP:null
+tile 3305 -355 130 90
+flags =  bypass on parlanguage 0
+inputs
+{
+0 	override_position
+}
+color 0.55 0.55 0.55 
+end

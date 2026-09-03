@@ -1,0 +1,7 @@
+?
+output 67108864 expression
+filter 67108913 f'$..{me.base}' f'$..{me.base}'
+expression 201326624 me.results
+outputformat 67108864 table
+language 67108864 json
+?

@@ -1,0 +1,9 @@
+?
+radx 67108881 0.130526 sin(ch(\"../coneangle\")/2)+sin(ch(\"../conedelta\")/2)
+rady 67108881 0.130526 sin(ch(\"../coneangle\")/2)+sin(ch(\"../conedelta\")/2)
+tx 67108864 0
+ty 67108864 0
+tz 67108881 -1 -ch(\"tube1/height\")
+reverseanchors 67108864 on
+arc 67108864 openarc
+?

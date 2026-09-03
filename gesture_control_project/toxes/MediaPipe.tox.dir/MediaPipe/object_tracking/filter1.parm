@@ -1,0 +1,7 @@
+?
+width 67109379 0.48 parent().par.Motioneasingfilter
+ramprate 201326609 60 me.time.rate
+filterpersample 67108864 on
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

@@ -1,0 +1,9 @@
+CHOP:timeslice
+tile 815 -55 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	add_forces
+}
+color 0.55 0.55 0.55 
+end

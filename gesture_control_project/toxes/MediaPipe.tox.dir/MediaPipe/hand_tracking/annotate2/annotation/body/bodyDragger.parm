@@ -1,0 +1,25 @@
+?
+pageindex 67108864 3
+layer 67108864 1
+hmode 67108864 fill
+vmode 67108864 fill
+alignallow 67108864 ignoremargin
+display 67108913 on "parent.Annotate.par.Mode in ['comment'] and not parent.Annotate.Editing"
+helpdat 67108881 ./help parent.Annotate.op('annotation/title/dragger/help')
+cursor 67108864 arrowAll
+clickthrough 67108913 on "op('bodyText').panel.focus or op('../title/titleText').panel.focus"
+allowuishortcuts 67108864 on
+resizecomp 201326641 "" parent.Annotate
+resizewmin 67108864 -100000
+resizewmax 67108864 100000
+resizehmin 67108864 -100000
+resizehmax 67108864 100000
+reposition 67108913 off "2 if me.panel.click <= 1 else 0"
+repocomp 201326609 "" parent.Annotate
+repositionxmin 67108864 -2e+06
+repositionxmax 67108864 2e+06
+repositionymin 67108864 -2e+06
+repositionymax 67108864 2e+06
+borderover 67108864 off
+Coveredop 67108928 bodyText
+?

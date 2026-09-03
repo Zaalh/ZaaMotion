@@ -1,0 +1,31 @@
+?
+pageindex 67108864 7
+selectpanel 67108864 opviewer
+w 67108881 299 "max(1, me.par.Opw)"
+h 67108881 300 "max(1, me.par.Oph)"
+leftanchor 67108881 0 "(parent.Annotate.par.Opviewerjustifyx+1.) / 2."
+horigin 67108881 0 "(parent.Annotate.par.Opviewerjustifyx+1.) / 2."
+bottomanchor 67108881 0 "(parent.Annotate.par.Opviewerjustifyy+1.) / 2."
+vorigin 67108881 0 "(parent.Annotate.par.Opviewerjustifyy+1.) / 2."
+display 67108881 off "parent.Annotate.par.Opviewer.eval() != None"
+clickthrough 67108881 on "parent.Annotate.Editing or not parent.Annotate.par.Opviewerinteractive"
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgalpha 67108881 0 parent.Annotate.par.Opviewerfillalpha.eval()
+borderar 67108864 0.3
+borderag 67108864 0.3
+borderab 67108864 0.3
+borderaalpha 67108881 1 me.panel.inside
+leftborder 67108864 bordera
+rightborder 67108864 bordera
+bottomborder 67108864 bordera
+topborder 67108864 bordera
+opviewer 67109379 ./out1 parent.Annotate.par.Opviewer
+align 67108864 gridrows
+crop 67108864 on
+Aspectviewer 67108945 1 op('opviewer').par.Opviewersizew/op('opviewer').par.Opviewersizeh
+Aspectpanel 67108945 0.61 "parent().width/parent().height if parent().height else 0"
+Opisnarrower 67108945 off "me.par.Aspectviewer < me.par.Aspectpanel"
+Opw 67108945 0 "[parent().width, parent().height*me.par.Aspectviewer][me.par.Opisnarrower] * parent.Annotate.par.Opviewerscale"
+Oph 67108945 0 "[parent().width/me.par.Aspectviewer, parent().height][me.par.Opisnarrower] * parent.Annotate.par.Opviewerscale"
+?

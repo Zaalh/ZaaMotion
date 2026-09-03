@@ -1,0 +1,7 @@
+?
+fps 67108864 off
+cookrate 67108864 on
+timeslicestep 67108864 on
+timeslice 67108864 on
+autoexportroot 201326609 "" me.parent()
+?

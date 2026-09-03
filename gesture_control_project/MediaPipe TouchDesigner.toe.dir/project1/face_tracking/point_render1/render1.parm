@@ -1,0 +1,8 @@
+?
+pageindex 67108864 5
+camera 67108912 cam1 op('cam1').par.Cameraobj
+multicamerahint 67108864 off
+resolutionw 67109411 1280 parent.PointRender.par.Resolutionw
+resolutionh 67109411 720 parent.PointRender.par.Resolutionh
+format 67108864 rgba32float
+?

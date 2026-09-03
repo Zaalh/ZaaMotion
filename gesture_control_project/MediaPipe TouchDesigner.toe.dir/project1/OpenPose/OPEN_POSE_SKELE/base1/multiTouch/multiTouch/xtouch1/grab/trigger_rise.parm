@@ -1,0 +1,17 @@
+?
+pageindex 67108864 1
+multitrigger 67108864 add
+attack 67108864 0.3
+ashape 67108864 linear
+peak 67108913 0.2 parent().par.Dragfilter
+peaklen 67108864 0
+decay 67108864 0
+dshape 67108864 linear
+sustain 67108913 0.2 me.par.peak
+release 67108864 0
+rshape 67108864 linear
+rate 201326609 60 me.time.rate
+timeslice 67108864 on
+autoexportroot 201326609 "" me.parent()
+exporttable 67108864 trigger1_export
+?

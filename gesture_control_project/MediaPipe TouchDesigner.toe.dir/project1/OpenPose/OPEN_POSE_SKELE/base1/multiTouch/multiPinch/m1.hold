@@ -1,0 +1,17 @@
+1
+0
+{
+   rate = 60
+   start = 44
+   tracklength = 1
+   tracks = 2
+   {
+      name = insideu
+      data_rle = 0.858483 
+   }
+   {
+      name = insidev
+      data_rle = 0.260083 
+   }
+
+}

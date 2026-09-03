@@ -1,0 +1,31 @@
+?
+pageindex 67108864 3
+tx 67108864 3
+ty 67108864 5
+tz 67108864 8
+ptx 67108864 -15.8272
+pty 67108864 -11.8704
+ptz 67108864 -15.8272
+prx 67108864 3.57248e-07
+pry 67108864 -8.89996e-07
+prz 67108864 8.11134e-06
+ppx 67108864 4.53367e-06
+ppy 67108864 6.20964e-07
+ppz 67108864 25.3358
+coneangle 67108864 0
+conedelta 67108864 15
+coneroll 67108864 0
+attenuated 67108864 on
+attenuationstart 67108864 13.1
+attenuationend 67108864 18
+attenuationexp 67108864 1.01
+projangle 67108864 30
+shadowtype 67108864 hard2d
+shadowcasters 67108864 "geo* banana butterfly"
+maxshadowsoftness 67108864 0.055
+orthowidth 67108864 1
+fov 67108864 140
+aperture 67108864 44.1
+premultrgbbyalpha 67108864 off
+material 67108864 ./phong1
+?

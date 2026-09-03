@@ -1,0 +1,15 @@
+?
+pageindex 67108864 7
+x 67108913 0 7+(me.digits-1)*parent().par.w*.19
+y 67108864 4
+w 67108913 50 parent().par.h*.7
+h 67108913 50 parent().par.h*.7
+layer 67108864 1
+resizecomp 201326609 "" me
+repocomp 201326592 ..
+top 67108864 ./icon
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+opviewer 67108864 ./icon
+clone 67108864 timer1
+?

@@ -1,0 +1,6 @@
+COMP:container
+v 2576.11 502.907 2.34259
+tile -250 -675 160 130
+flags =  picked on current on parlanguage 0
+color 0.55 0.55 0.55 
+end

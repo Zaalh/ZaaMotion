@@ -1,0 +1,5 @@
+?
+const0value 67108881 0 me.time.play
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" parent()
+?

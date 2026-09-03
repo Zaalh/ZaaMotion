@@ -1,0 +1,7 @@
+?
+pageindex 67108864 2
+chopop 67108864 sub
+torange1 67108896 0
+torange2 67108913 0.05 0.9*op('grab')[0]
+autoexportroot 201326609 "" me.parent()
+?

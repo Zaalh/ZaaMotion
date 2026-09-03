@@ -1,0 +1,33 @@
+1
+0
+{
+   rate = 60
+   start = 511
+   tracklength = 1
+   tracks = 6
+   {
+      name = detectTime
+      data_rle = 97 
+   }
+   {
+      name = drawTime
+      data_rle = 1 
+   }
+   {
+      name = sourceFrameRate
+      data_rle = 30 
+   }
+   {
+      name = realTimeRatio
+      data_rle = 2.94 
+   }
+   {
+      name = totalInToOutDelay
+      data_rle = -8.88 
+   }
+   {
+      name = isRealtime
+      data_rle = 0 
+   }
+
+}

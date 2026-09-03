@@ -1,0 +1,14 @@
+?
+pages 1 Config
+772804871 Sop SOP 1 1 0 0 1 1 1 2 0 ./rectangle "" Config 1
+772813313 Resetpos "Reset Position" 1 1 0 -10 1 1 -10 1 0 10 1 1 10 2 0 "" "" 2 0 "" "" Config 9
+772804869 Reset Reset 1 1 0 0 1 1 1 2 0 "" "" Config 8
+772804874 Texture Texture 1 1 0 0 1 1 1 2 0 ./texture "" Config 0
+772804867 Touchscale "Enable Two Touch Scale" 1 1 0 0 1 1 1 2 1 "" "" Config 4
+772804867 Touchrz "Enable Two Touch Rotate Z" 1 1 0 0 1 1 1 2 1 "" "" Config 7
+772804865 Touchscalemin "Minimum Touch Scale" 1 1 0.1 0 1 1 1 2 0.5 "" "" Config 5
+772804865 Touchscalemax "Maximum Touch Scale" 1 1 0 0 1 100 10 2 5 "" "" Config 6
+772804865 Resetrz "Reset Rotate Z" 1 1 -180 -180 1 180 180 2 0 "" "" Config 11
+772804865 Resetscale "Reset Scale" 1 1 0 0 1 1 1 2 0 "" "" Config 10
+772804865 Dposduv "Delta Pos per Delta UV" 1 1 0 0 1 100 100 2 20 "" "" Config 12
+?

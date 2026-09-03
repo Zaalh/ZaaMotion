@@ -1,0 +1,9 @@
+?
+fromop 201326609 "" me.parent()
+op 67108864 ..
+pars 67108864 Value1
+onpulse 67108864 off
+builtin 67108864 off
+defaultreadencoding 67108864 cp1252
+language 67108864 python
+?

@@ -1,0 +1,6 @@
+COMP:light
+tile 1013 -953 160 130
+flags =  viewer 1 display on pickable on parlanguage 0
+color 0.55 0.55 0.55 
+view 34 0.2 1 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 -0 -0 -10 1 15 1 1 1 195 787 1 -1 1 1 9 0 0 3 0 1
+end

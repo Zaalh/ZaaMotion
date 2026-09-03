@@ -1,0 +1,6 @@
+?
+pageindex 67108864 1
+gain 67108881 1 op('resolution')['height']/op('resolution')['width']
+postoff 67108864 0.235
+autoexportroot 201326609 "" parent()
+?

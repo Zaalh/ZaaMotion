@@ -1,0 +1,216 @@
+1
+{
+   rate = 60
+   start = 0
+   tracklength = 1
+   tracks = 52
+   {
+      name = _neutral
+      data_rle = 1.41285e-06 
+   }
+   {
+      name = browDownLeft
+      data_rle = 0.0206739 
+   }
+   {
+      name = browDownRight
+      data_rle = 0.0520793 
+   }
+   {
+      name = browInnerUp
+      data_rle = 0.129495 
+   }
+   {
+      name = browOuterUpLeft
+      data_rle = 0.110882 
+   }
+   {
+      name = browOuterUpRight
+      data_rle = 0.0436995 
+   }
+   {
+      name = cheekPuff
+      data_rle = 1.19537e-05 
+   }
+   {
+      name = cheekSquintLeft
+      data_rle = 1.98961e-07 
+   }
+   {
+      name = cheekSquintRight
+      data_rle = 2.25977e-07 
+   }
+   {
+      name = eyeBlinkLeft
+      data_rle = 0.0741097 
+   }
+   {
+      name = eyeBlinkRight
+      data_rle = 0.0251119 
+   }
+   {
+      name = eyeLookDownLeft
+      data_rle = 0.0524555 
+   }
+   {
+      name = eyeLookDownRight
+      data_rle = 0.0570486 
+   }
+   {
+      name = eyeLookInLeft
+      data_rle = 0.0638504 
+   }
+   {
+      name = eyeLookInRight
+      data_rle = 0.0256479 
+   }
+   {
+      name = eyeLookOutLeft
+      data_rle = 0.0743024 
+   }
+   {
+      name = eyeLookOutRight
+      data_rle = 0.142687 
+   }
+   {
+      name = eyeLookUpLeft
+      data_rle = 0.1276 
+   }
+   {
+      name = eyeLookUpRight
+      data_rle = 0.132838 
+   }
+   {
+      name = eyeSquintLeft
+      data_rle = 0.477861 
+   }
+   {
+      name = eyeSquintRight
+      data_rle = 0.305565 
+   }
+   {
+      name = eyeWideLeft
+      data_rle = 0.00721568 
+   }
+   {
+      name = eyeWideRight
+      data_rle = 0.014173 
+   }
+   {
+      name = jawForward
+      data_rle = 2.20265e-05 
+   }
+   {
+      name = jawLeft
+      data_rle = 0.00360121 
+   }
+   {
+      name = jawOpen
+      data_rle = 0.046794 
+   }
+   {
+      name = jawRight
+      data_rle = 4.8031e-05 
+   }
+   {
+      name = mouthClose
+      data_rle = 0.04534 
+   }
+   {
+      name = mouthDimpleLeft
+      data_rle = 0.0102093 
+   }
+   {
+      name = mouthDimpleRight
+      data_rle = 0.00253235 
+   }
+   {
+      name = mouthFrownLeft
+      data_rle = 1.82973e-05 
+   }
+   {
+      name = mouthFrownRight
+      data_rle = 2.46403e-05 
+   }
+   {
+      name = mouthFunnel
+      data_rle = 0.00204635 
+   }
+   {
+      name = mouthLeft
+      data_rle = 0.0130085 
+   }
+   {
+      name = mouthLowerDownLeft
+      data_rle = 0.000170789 
+   }
+   {
+      name = mouthLowerDownRight
+      data_rle = 0.000141875 
+   }
+   {
+      name = mouthPressLeft
+      data_rle = 0.0209353 
+   }
+   {
+      name = mouthPressRight
+      data_rle = 0.0130754 
+   }
+   {
+      name = mouthPucker
+      data_rle = 0.141534 
+   }
+   {
+      name = mouthRight
+      data_rle = 0.000399629 
+   }
+   {
+      name = mouthRollLower
+      data_rle = 0.0217515 
+   }
+   {
+      name = mouthRollUpper
+      data_rle = 0.0151798 
+   }
+   {
+      name = mouthShrugLower
+      data_rle = 0.0178976 
+   }
+   {
+      name = mouthShrugUpper
+      data_rle = 0.00505366 
+   }
+   {
+      name = mouthSmileLeft
+      data_rle = 0.000136609 
+   }
+   {
+      name = mouthSmileRight
+      data_rle = 0.000107793 
+   }
+   {
+      name = mouthStretchLeft
+      data_rle = 0.000195361 
+   }
+   {
+      name = mouthStretchRight
+      data_rle = 0.000342529 
+   }
+   {
+      name = mouthUpperUpLeft
+      data_rle = 1.78062e-05 
+   }
+   {
+      name = mouthUpperUpRight
+      data_rle = 1.91599e-05 
+   }
+   {
+      name = noseSneerLeft
+      data_rle = 2.20605e-07 
+   }
+   {
+      name = noseSneerRight
+      data_rle = 3.83399e-07 
+   }
+
+}

@@ -1,0 +1,6 @@
+COMP:cam
+tile 725 -250 160 130
+flags =  picked on display on pickable on
+color 0.55 0.55 0.55 
+view 34 0.2 1 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 -0 -0 -5 1 15 1 1 1 195 787 1 -1 1 1 9 1 0 3 0 1
+end

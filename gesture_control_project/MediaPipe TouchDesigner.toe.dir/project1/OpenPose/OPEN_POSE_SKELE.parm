@@ -1,0 +1,12 @@
+?
+pageindex 67108864 3
+parentshortcut 67108864 openpose
+opviewer 67108864 ./bg
+enableexternaltox 67108864 off
+Amp 67108928 0
+Period 67108928 1.65
+Effect 67108928 0.324
+Txversion 67109184 0.0.1
+Txdate 67109184 05/30/2024
+Txheader 67109184 "OPEN_POSE_SKELE - TD Tool by Dotsimulate"
+?

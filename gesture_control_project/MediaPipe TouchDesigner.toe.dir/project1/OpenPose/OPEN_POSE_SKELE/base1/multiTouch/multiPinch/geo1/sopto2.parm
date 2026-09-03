@@ -1,0 +1,10 @@
+?
+sop 67108864 objectmerge1
+position 67108864 off
+custom 67108864 on
+attribscope 67108864 "P(0) P(1)"
+renamescope 67108864 "tx ty"
+rate 201326609 60 me.time.rate
+exportmethod 67108864 datname
+autoexportroot 201326609 "" me.parent()
+?

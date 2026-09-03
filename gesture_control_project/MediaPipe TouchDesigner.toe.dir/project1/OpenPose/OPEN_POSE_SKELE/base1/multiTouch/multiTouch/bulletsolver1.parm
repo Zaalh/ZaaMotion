@@ -1,0 +1,10 @@
+?
+gravityx 67108864 0
+gravityy 67108864 0
+gravityz 67108864 -10
+dimension 67108864 2d
+angmultx 67108864 0.98
+angmulty 67108864 0.98
+angmultz 67108864 0.98
+rate 201326609 60 me.time.rate
+?

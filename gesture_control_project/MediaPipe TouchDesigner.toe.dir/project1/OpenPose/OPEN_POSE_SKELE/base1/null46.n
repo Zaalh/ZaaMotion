@@ -1,0 +1,9 @@
+DAT:null
+tile -5950 1612 165 103
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	select15
+}
+color 0.55 0.55 0.55 
+end

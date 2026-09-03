@@ -1,0 +1,9 @@
+?
+fromop 201326609 "" me.parent()
+panels 201326608 .. me.parent()
+panelvalue 67108880 "select key" ''
+ontooff 67108864 on
+valuechange 67108864 on
+defaultreadencoding 67108864 cp1252
+language 67108864 python
+?

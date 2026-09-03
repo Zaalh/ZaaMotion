@@ -1,0 +1,6 @@
+COMP:container
+v 1666.53 -1897.31 3.82121
+tile 25 -1100 160 129
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+end

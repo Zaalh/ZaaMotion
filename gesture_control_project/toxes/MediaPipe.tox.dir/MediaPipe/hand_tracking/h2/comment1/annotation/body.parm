@@ -1,0 +1,28 @@
+?
+pageindex 67108864 1
+x 67108864 10
+y 67108864 -10
+w 67108881 400 "min(parent().width, 1000)"
+h 67108881 160 "min(parent().height - op('title').height, 500)"
+hmode 67108864 fill
+vmode 67108864 fill
+bottomanchor 67108864 1
+vorigin 67108864 1
+alignorder 67108864 1
+display 67108913 on "parent.Annotate.par.Mode in ['annotate', 'comment']"
+clickthrough 67108913 on "not parent.Annotate.Editing"
+allowuishortcuts 67108864 on
+resizecomp 201326592 ""
+resizewmin 67108864 -4000
+resizewmax 67108864 4000
+resizehmin 67108864 -4000
+resizehmax 67108864 4000
+repocomp 201326608 "" me
+borderar 67108913 1 parent.Annotate.TitleColor[0]
+borderag 67108913 0.866667 parent.Annotate.TitleColor[1]
+borderab 67108913 1 parent.Annotate.TitleColor[2]
+borderbalpha 67108864 0
+borderover 67108864 off
+justifyh 67108864 left
+scrollbarthickness 67108864 79
+?

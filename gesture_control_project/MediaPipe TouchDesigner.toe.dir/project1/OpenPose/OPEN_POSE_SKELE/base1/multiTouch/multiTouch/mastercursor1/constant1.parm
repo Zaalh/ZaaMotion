@@ -1,0 +1,6 @@
+?
+pageindex 67108864 7
+const0value 67108913 0 parent().par.Interactor.eval().par.Drag
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" me.parent()
+?

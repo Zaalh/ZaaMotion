@@ -1,0 +1,10 @@
+COMP:button
+tile 70 24 160 102
+flags =  viewer 1 render on parlanguage 0
+exports
+{
+./script_export
+}
+
+color 0.56 0.56 0.56 
+end

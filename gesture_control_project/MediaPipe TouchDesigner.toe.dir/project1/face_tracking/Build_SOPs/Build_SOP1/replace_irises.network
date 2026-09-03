@@ -1,0 +1,11 @@
+1
+compinputs
+{
+0 	landmarks_to_SOP1
+	in1
+	SOP
+1 	irises1
+	in2
+	DAT
+}
+end

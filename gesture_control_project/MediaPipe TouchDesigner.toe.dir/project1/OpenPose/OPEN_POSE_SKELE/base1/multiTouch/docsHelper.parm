@@ -1,0 +1,22 @@
+?
+pageindex 67108864 7
+w 67108864 32
+h 67108864 32
+layer 67108864 1
+display 67108864 off
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+ext0object 67108864 op('./DocsHelper').module.DocsHelper(me)
+ext0promote 67108864 on
+parentshortcut 67108864 DocsHelper
+clone 67108913 "" op.TDResources.op('docsHelper')
+Helpcommand 67108977 "" ext.DocsHelper.HelpCommand
+Palettename 67108960 multiTouch
+Palettecomp 67108945 "" parent()
+Experimental 67109201 on app.experimental
+Wikipage 67109056 ""
+Url 67109056 https://www.derivative.ca
+Version 67109184 1.3
+?

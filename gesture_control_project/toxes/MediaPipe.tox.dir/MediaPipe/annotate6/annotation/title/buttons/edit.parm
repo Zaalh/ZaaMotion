@@ -1,0 +1,31 @@
+?
+pageindex 67108864 3
+text 67108913 X "chr(0xf1781) "
+callbacks 67108864 text1_callbacks
+legacyfontselection 67108864 on
+font 67108864 "Material Design Icons"
+fontsize 67108913 20 parent().height*.5
+fontcolorr 67108913 1 "parent.Annotate.TitleColor[0] + (0.35 if me.panel.inside else 0.2) + (0.2 if parent.Annotate.Editing else 0)"
+fontcolorg 67108913 1 "parent.Annotate.TitleColor[1] + (0.35 if me.panel.inside else 0.2) + (0.2 if parent.Annotate.Editing else 0)"
+fontcolorb 67108913 1 "parent.Annotate.TitleColor[2] + (0.35 if me.panel.inside else 0.2) + (0.2 if parent.Annotate.Editing else 0)"
+textpaddingl 67108864 0
+textpaddingr 67108864 0
+textpaddingb 67108864 0.25
+textpaddingt 67108864 0.25
+textpaddingunits 67108864 fract
+alignxmode 67108864 bbox
+alignymode 67108864 bbox
+w 67108864 30
+fixedaspect 67108864 vertical
+vmode 67108864 fill
+display 67108913 on "parent(3).panel.inside or parent.Annotate.Editing"
+allowuishortcuts 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67108864 1
+bgcolorg 67108864 1
+bgcolorb 67108864 1
+top 67108864 icon
+borderover 67108864 off
+composite 67108864 add
+?

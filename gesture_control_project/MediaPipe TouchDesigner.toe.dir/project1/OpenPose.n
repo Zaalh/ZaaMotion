@@ -1,0 +1,6 @@
+COMP:base
+v 633.733 430.782 0.140072
+tile 600 -925 160 130
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+end

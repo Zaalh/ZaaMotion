@@ -1,0 +1,51 @@
+?
+pageindex 67108864 4
+text 67109411 Derivative parent.Annotate.par.Titletext
+smartpunct 67108913 off parent.Annotate.par.Smartquote
+editmode 67108864 editable
+fieldfocus 67108864 ../focusOrder
+dragdropmode 67108864 panel
+callbacks 67108864 titleText_callbacks
+legacyfontselection 67108864 on
+font 67108864 "Open Sans"
+bold 67108864 on
+scaletofit 67108864 onlyshrink
+fontsize 67108913 20 me.height*0.6
+linespacing 67108864 1.43
+fontcolorr 67108913 0.72 parent.Annotate.TitleFontColor[0]
+fontcolorg 67108913 0.852 parent.Annotate.TitleFontColor[1]
+fontcolorb 67108913 0.9 parent.Annotate.TitleFontColor[2]
+customselectcolor 67108864 on
+selectcolorr 67108913 0 parent.Annotate.TitleSelectColor[0]
+selectcolorg 67108913 0.25 parent.Annotate.TitleSelectColor[1]
+selectcolorb 67108913 0.35 parent.Annotate.TitleSelectColor[2]
+textpaddingl 67108913 0 "2 + me.height/5 "
+textpaddingr 67108913 0 me.par.textpaddingl
+textpaddingb 67108913 8 "me.height / 5"
+textpaddingt 67108913 8 "me.height / 5"
+alignx 67108913 left parent.Annotate.par.Titlealign
+x 67108864 10
+y 67108864 10
+h 67108881 30 "op('./text').par.fontsizex * 1.1"
+hmode 67108864 anchors
+leftoffset 67108913 14 "op('buttons').width if parent.Annotate.par.Titlealign == 'center' else 0"
+vmode 67108864 fill
+bottomanchor 67108864 1
+vorigin 67108864 1
+cursor 67108864 ibeam
+resizecomp 201326624 ""
+resizewmin 67108864 -10000
+resizewmax 67108864 10000
+resizehmin 67108864 -10000
+resizehmax 67108864 10000
+repocomp 201326608 "" me
+repositionxmin 67108864 -10000
+repositionxmax 67108864 10000
+repositionymin 67108864 -10000
+repositionymax 67108864 10000
+topfill 67108864 vertical
+borderar 67108864 0.498039
+borderag 67108864 0.866667
+borderab 67108864 1
+borderover 67108864 off
+?

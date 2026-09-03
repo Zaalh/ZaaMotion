@@ -1,0 +1,9 @@
+CHOP:null
+tile 470 -160 130 90
+flags =  viewer 1 render on parlanguage 0
+inputs
+{
+0 	mult_by_friction_coefficient
+}
+color 0.55 0.55 0.55 
+end

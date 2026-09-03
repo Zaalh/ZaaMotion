@@ -1,0 +1,6 @@
+COMP:null
+tile -25 1700 160 130
+flags =  pickable on parlanguage 0
+color 0.55 0.55 0.55 
+view 28 0.2 1 1 0 0 1 0 0 1 0 0 -3.37302 1 0 0 0 0 1 0 0 0 0 1 0 0 0 2.7307 1 16 1 1 1 195 4883 1 -1 1 1 11 0 0 0 3 0 1
+end

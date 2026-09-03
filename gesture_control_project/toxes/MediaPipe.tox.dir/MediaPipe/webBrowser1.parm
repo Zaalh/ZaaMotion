@@ -1,0 +1,29 @@
+?
+pageindex 67108864 7
+w 67109379 1280 parent().par.w
+h 67109395 720 parent().par.h parent().par.h
+mousewheel 67108864 on
+uvbuttonsleft 67108864 1
+uvbuttonsmiddle 67108864 1
+uvbuttonsright 67108864 1
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108864 ./out1
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+ext0promote 67108864 on
+parentshortcut 67108864 WebBrowser
+Address 67108960 http://localhost:50088?Webcam=FaceTime+HD+Camera+%283A71%3AF4B5%29&Resolutionw=1280.0&Resolutionh=720.0&Wflip=1&Autoport=1&Reset=0&Generatefacelandmarksgui=0&Detectfacelandmarks=1&Generatehandgui=0&Detectgestures=1&Generateposegui=0&Detectposes=1&Generateobjectsgui=0&Detectobjects=1&Geneartesimplefacegui=0&Detectfaces=1&Generateimageclasifygui=0&Detectimages=1&Generateimageembeddingsgui=0&Detectimageembeddings=1&Generateimagesegmentationgui=0&Detectsegments=0&Showoverlays=1&Fdmodeltype=shortrange&Fdminconf=0.5&Fdminsuppression=0.3&Fnumfaces=2&Fblendshapes=1&Ftransmtrx=1&Fdetectconf=0.5&Fpresconf=0.5&Ftrackconf=0.5&Gnumhands=2&Hdetectconf=0.2&Hpresconf=0.2&Htrackconf=0.2&Gestures=&Gnumgestures=2&Gscore=0.2&Posemodeltype=full&Pnumposes=1&Pdetectconf=0.335&Ppresconf=0.5&Ptrackconf=0.5&Omodeltype=full&Onumobjects=-1&Oscore=0.5&Iscore=0&Inumoresults=-1&Imodeltype=accurate&Smodeltype=selfieMulticlass&Sshowmulticlassbackgroundonly=0&Scolor0r=0.0&Scolor0g=0.0&Scolor0b=0.0&Scolor6r=1.0&Scolor6g=1.0&Scolor6b=1.0&Scolor1r=0.76&Scolor1g=0.0&Scolor1b=0.13&Scolor2r=1.0&Scolor2g=0.0&Scolor2b=1.0&Scolor3r=1.0&Scolor3g=0.77&Scolor3b=0.0&Scolor4r=0.0&Scolor4g=1.0&Scolor4b=0.0&Scolor5r=0.0&Scolor5g=1.0&Scolor5b=1.0&Iemodeltype=large
+Searchterm 67108928 "Web Render TOP"
+Searchpage 67108928 duckduck
+Transparent 67108928 on
+Error 67109056 ""
+Errorcode 67109056 ""
+Httpstatus 67109056 200
+Version 67109184 1.2.0
+Reloadsrc 67108945 0 parent().par.Reset
+Toxsavebuild 67109184 2022.21870
+Volume 67109056 1
+Driver 67109056 default
+Device 67109056 default
+?

@@ -1,0 +1,6 @@
+?
+chops 67108913 op('../../boxBound') op('../../boxBound')
+channames 67108864 "maxx maxy"
+renameto 67108864 "x y"
+autoexportroot 201326609 "" me.parent()
+?

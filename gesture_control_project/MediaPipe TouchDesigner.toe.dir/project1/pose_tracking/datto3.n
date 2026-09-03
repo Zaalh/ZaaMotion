@@ -1,0 +1,5 @@
+CHOP:datto
+tile -650 625 130 90
+flags =  parlanguage 0
+color 0.55 0.55 0.55 
+end

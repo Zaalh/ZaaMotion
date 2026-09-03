@@ -1,0 +1,19 @@
+?
+pageindex 67108864 7
+w 67108864 1280
+h 67108864 720
+display 67108864 off
+mousewheel 67108864 on
+uvbuttonsleft 67108864 1
+uvbuttonsmiddle 67108864 1
+uvbuttonsright 67108864 1
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108864 ./out1
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+parentshortcut 67109120 PointRender
+Pointsize 67108928 0.013
+Resolutionw 67108945 1280 parent().width
+Resolutionh 67108945 960 parent().height
+?

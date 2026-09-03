@@ -1,0 +1,9 @@
+TOP:transform
+tile 125 -425 130 90
+flags =  picked on parlanguage 0
+inputs
+{
+0 	in2
+}
+color 0.55 0.55 0.55 
+end

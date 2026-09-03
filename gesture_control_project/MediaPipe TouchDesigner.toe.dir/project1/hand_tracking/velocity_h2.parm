@@ -1,0 +1,9 @@
+?
+pageindex 67108864 3
+clone 67108864 velocity_h1
+Width 67108945 0.78 op('velocity_h1').par.Width
+Fromrange1 67108945 0 op('velocity_h1').par.Fromrange1
+Fromrange2 67108945 10 op('velocity_h1').par.Fromrange2
+Entryframeignore 67108928 5
+Ignoreframesinactivechan 67108928 on
+?

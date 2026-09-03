@@ -1,0 +1,7 @@
+?
+active 67108864 on
+port 67109379 9980 parent().par.Mediapipeport
+callbacks 67108864 webserver1_callbacks
+password 67109888 ""
+language 67108864 text
+?

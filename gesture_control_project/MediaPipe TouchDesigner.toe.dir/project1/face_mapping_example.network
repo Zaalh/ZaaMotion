@@ -1,0 +1,14 @@
+1
+compinputs
+{
+0 	face_tracking/faceMask1
+	in1
+	SOP
+1 	select1
+	in2
+	TOP
+2 	face_tracking/faceMask2
+	in3
+	SOP
+}
+end

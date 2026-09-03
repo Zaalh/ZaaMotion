@@ -1,0 +1,13 @@
+?
+pageindex 67108864 2
+compute 67108864 measure
+translate 67108864 off
+distance 67108864 on
+outputrange 67108864 startend
+startunit 67108864 samples
+end 67108881 -61 "me.inputs[0].numSamples - 1"
+endunit 67108864 samples
+timeslice 67108864 on
+exportmethod 67108864 datname
+autoexportroot 201326609 "" parent()
+?

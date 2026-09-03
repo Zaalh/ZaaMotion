@@ -1,0 +1,14 @@
+?
+mode 67108864 specdat
+specdat 67108864 null1
+font 67108864 Roboto
+fontsize 67108864 24
+layoutsizew 67108864 10
+layoutsizeh 67109376 10 -10
+textpaddingl 67108864 10
+textpaddingr 67108864 0
+textpaddingb 67108864 0
+textpaddingt 67108864 20
+aligny 67108864 top
+material 67108864 constant1
+?

@@ -1,0 +1,17 @@
+1
+0
+{
+   rate = 60
+   start = 44
+   tracklength = 1
+   tracks = 2
+   {
+      name = x
+      data_rle = -7.64644 
+   }
+   {
+      name = y
+      data_rle = 2.22709 
+   }
+
+}

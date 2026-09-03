@@ -1,0 +1,14 @@
+?
+pageindex 67108864 2
+h 67108913 300 op('../title').height
+hmode 67108864 fill
+display 67108913 on "parent.Annotate.par.Mode in ['annotate', 'networkbox']"
+clickthrough 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67108913 0 parent.Annotate.TitleColor[0]
+bgcolorg 67108913 0 parent.Annotate.TitleColor[1]
+bgcolorb 67108913 0 parent.Annotate.TitleColor[2]
+bgalpha 67108881 1 parent.Annotate.par.Backcoloralpha
+borderover 67108864 off
+?

@@ -1,0 +1,10 @@
+DAT:json
+tile 0 -100 138 93
+flags =  parlanguage 0
+inputs
+{
+0 	mediapipePose
+}
+color 0.55 0.55 0.55 
+view 8 0 1 1 1 0 -0.00476614 0 0 1 1
+end

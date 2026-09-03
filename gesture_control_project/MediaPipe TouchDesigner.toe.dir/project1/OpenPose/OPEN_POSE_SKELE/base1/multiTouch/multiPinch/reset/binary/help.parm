@@ -1,0 +1,8 @@
+?
+expr 67108864 parent().par.Help
+rowindexend 201326609 0 "me.inputs[0].numRows - 1"
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+colindexend 201326609 0 "me.inputs[0].numCols - 1"
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+language 67108864 text
+?

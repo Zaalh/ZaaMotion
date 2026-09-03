@@ -1,0 +1,17 @@
+?
+radiusx 67108864 0.36
+radiusy 67108864 0.36
+fillcolorr 67108913 0 "[parent(2).par.Bgcolorr, .7][int(parent(2).par.Value1.eval())]"
+fillcolorg 67108913 0 "[parent(2).par.Bgcolorg, .7][int(parent(2).par.Value1.eval())]"
+fillcolorb 67108913 0 "[parent(2).par.Bgcolorb, .7][int(parent(2).par.Value1.eval())]"
+borderr 67108864 0.7
+borderg 67108864 0.7
+borderb 67108864 0.7
+borderwidth 67108864 0.05
+softness 67108864 0.05
+softnessoffset 67108864 0.5
+softnesstype 67108864 hybridcubic
+combineinput 67108864 res
+resolutionw 67108864 64
+resolutionh 67108864 64
+?

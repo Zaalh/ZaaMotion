@@ -1,0 +1,27 @@
+?
+pages 2 VFS About
+772804880 Filesource "Source File" 1 1 0 0 1 1 1 2 0 "app.samplesFolder + '/Map/Banana.tif'" "" VFS 12
+772804869 Add "Add From Disk" 1 1 0 0 1 1 1 2 0 "" "" VFS 13
+-1374678779 List "List All Virtual Files To Textport" 1 1 0 0 1 1 1 2 0 "" "" VFS 2
+772804869 Remove "Remove All Virtual Files" 1 1 0 0 1 1 1 2 0 "" "" VFS 3
+772804868 Virtualpath "Virtual Path" 1 1 0 0 1 1 1 2 0 "" "" VFS 8
+772804869 Help Help 1 1 0 0 1 1 1 2 0 "" "" About 0
+772804868 Version Version 1 1 0 0 1 1 1 2 0 "" "" About 1
+772804867 Echocommands "Echo Commands To Textport" 1 1 0 0 1 1 1 2 1 "" "" VFS 4
+772804866 Virtualfileindex Index 1 1 0 0 1 1 20 2 0 "" "" VFS 7
+772804869 Addfromtable "Add From Table" 1 1 0 0 1 1 1 2 0 "" "" VFS 16
+772804875 Pathstable "Paths Table" 1 1 0 0 1 1 1 2 0 "" "" VFS 15
+772804869 Removesingle "Remove Virtual File" 1 1 0 0 1 1 1 2 0 "" "" VFS 9
+772804867 Removeallbeforeadds "Remove All Files Before Adds" 1 1 0 0 1 1 1 2 1 "" "" VFS 5
+772804874 Imagesourcetop "Image Source TOP" 1 1 0 0 1 1 1 2 0 "" "" VFS 18
+772804879 Virtualfileimagefiletype "Virtual File Image Filetype" 1 1 0 0 1 1 1 2 0 .jpg "" VFS 4097 8 .bmp .bmp .dds .dds .exr .exr .jpeg .jpeg .jpg .jpg .png .png .tif .tif .tiff .tiff 20
+772804869 Addfromtop "Add From TOP" 1 1 0 0 1 1 1 2 0 "" "" VFS 22
+772804868 Virtualfileimagename "Virtual File Name" 1 1 0 0 1 1 1 2 0 image1 "" VFS 19
+772804867 Autoincrementname "Auto-Increment Name" 1 1 0 0 1 1 1 2 0 "" "" VFS 21
+-1374678763 Virtualfile "Virtual File" 1 1 0 0 1 1 1 2 0 "" "" VFS 6
+772804869 Rename "Rename Virtual File" 1 1 0 0 1 1 1 2 0 "" "" VFS 10
+-1374678763 Fromexternalfile "Add Virtual File From Disk" 1 1 0 0 1 1 1 2 0 "" "" VFS 11
+-1374678763 Fromtable "Add Virtual Files From Table" 1 1 0 0 1 1 1 2 0 "" "" VFS 14
+-1374678763 Fromtop "Add Virtual Image File From TOP" 1 1 0 0 1 1 1 2 0 "" "" VFS 17
+772804868 Toxsavebuild ".tox Save Build" 1 1 0 0 1 1 1 2 0 "" "" About 2
+?

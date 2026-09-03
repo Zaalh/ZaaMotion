@@ -1,0 +1,5 @@
+?
+pageindex 67108864 1
+expr0expr 201326641 0 (op('speed')[0]>parent().par.Frictionstop)*me.inputVal
+autoexportroot 201326609 "" me.parent()
+?

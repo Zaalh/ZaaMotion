@@ -1,0 +1,8 @@
+?
+const0name 67108896 x
+const0value 67108913 12703.3 op('feedback')[1,'position']
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" me.parent()
+const1name 67108896 y
+const1value 67108913 0 op('feedback')[2,'position']
+?

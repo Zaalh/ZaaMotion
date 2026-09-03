@@ -1,0 +1,24 @@
+?
+w 67108881 46 "me.height + me.par.marginl * 2"
+h 67108881 300 "parent().height "
+fixedaspect 67108864 vertical
+vmode 67108864 fill
+bottomanchor 67108864 0.1
+topanchor 67108864 0.9
+alignorder 67108913 2 "1 if parent.Annotate.par.Titlealign != 'right' else - 1"
+allowuishortcuts 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67108864 1
+bgcolorg 67108864 1
+bgcolorb 67108864 1
+borderover 67108864 off
+composite 67108864 add
+align 67108864 verttb
+marginl 67108912 0 "int(me.height / 10)"
+marginr 67108912 0 me.par.marginl
+marginb 67108912 0 me.par.marginl
+margint 67108912 0 me.par.marginl
+justifyh 67108864 center
+justifyv 67108864 center
+?

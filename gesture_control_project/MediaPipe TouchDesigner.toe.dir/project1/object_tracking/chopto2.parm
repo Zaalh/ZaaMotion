@@ -1,0 +1,5 @@
+?
+chop 67108864 centered_instances
+chanscope 67108864 "x y"
+attscope 67108864 "P(0) P(1)"
+?

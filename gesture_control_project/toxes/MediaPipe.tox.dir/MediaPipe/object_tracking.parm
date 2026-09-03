@@ -1,0 +1,18 @@
+?
+pageindex 67108864 6
+w 67108913 400 parent().width
+h 67108913 300 parent().height
+display 67108864 off
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108864 ./out1
+borderover 67108864 off
+enableexternaltox 67108864 off
+externaltox 67108864 toxes/object_tracking.tox
+Motioneasingfilter 67108928 0.114
+Rectangles 67108928 on
+Linenearcolorr 67108928 1
+Linenearcolorg 67108928 1
+Linenearcolorb 67108928 1
+Text 67108928 on
+?

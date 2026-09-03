@@ -1,0 +1,7 @@
+?
+pageindex 67108864 1
+crname 67108864 Left_iris
+usenumber 67108864 on
+rangestart 67108864 0
+rangeend 201326609 0 "me.inputs[0].numPrims if me.par.entity == 'primitive' else me.inputs[0].numPoints"
+?

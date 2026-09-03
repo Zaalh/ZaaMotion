@@ -1,0 +1,8 @@
+1
+compinputs
+{
+0 	MediaPipe/pose
+	in1
+	DAT
+}
+end

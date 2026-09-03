@@ -1,0 +1,10 @@
+TOP:add
+tile 555 8 130 105
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	corner1
+1 	transform1
+}
+color 0.55 0.55 0.55 
+end

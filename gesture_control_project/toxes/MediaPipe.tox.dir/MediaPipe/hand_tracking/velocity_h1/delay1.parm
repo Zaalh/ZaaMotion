@@ -1,0 +1,8 @@
+?
+delay 67109395 3 parent().par.Entryframesupression parent().par.Entryframeignore
+delayunit 67108864 frames
+maxdelay 67109427 3 parent().par.Entryframesupression parent().par.Entryframeignore
+maxdelayunit 67108896 frames
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

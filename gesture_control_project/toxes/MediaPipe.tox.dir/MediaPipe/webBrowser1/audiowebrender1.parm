@@ -1,0 +1,6 @@
+?
+active 67108881 on "parent.WebBrowser.par.Audio == 'audiochop capture'"
+webrender 67108864 webrender1
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

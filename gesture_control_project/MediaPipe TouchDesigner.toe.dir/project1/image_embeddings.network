@@ -1,0 +1,8 @@
+1
+compinputs
+{
+0 	MediaPipe/image_embedding
+	in1
+	DAT
+}
+end

@@ -1,0 +1,4 @@
+?
+sx 67108881 -1 "-1 if op('MediaPipe').par.Wflip else 1"
+sy 67108864 1
+?

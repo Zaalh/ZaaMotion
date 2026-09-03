@@ -1,0 +1,28 @@
+?
+tx 201326641 0.885317 me.inputPoint.x
+ty 201326641 0.0787989 me.inputPoint.y
+tz 201326641 1.8434e-06 me.inputPoint.z
+weight 201326609 1 me.inputPoint.w
+doclr 67108864 on
+diffr 201326608 0.182 me.inputColor[0]
+diffg 201326608 0.91 me.inputColor[1]
+diffb 201326608 0 me.inputColor[2]
+alpha 201326609 1 me.inputColor[3]
+premultrgbbyalpha 67108864 off
+nx 201326609 0 me.inputNormal[0]
+ny 201326609 0 me.inputNormal[1]
+nz 201326609 0 me.inputNormal[2]
+mapu 201326609 0 me.inputTexture[0]
+mapv 201326609 0 me.inputTexture[1]
+mapw 201326609 0 me.inputTexture[2]
+width 201326609 1 me.inputPoint.width[0]
+pscale 201326609 0 me.inputPoint.pscale[0]
+tension 201326609 0 me.inputPoint.tension[0]
+springk 201326609 0 me.inputPoint.springk[0]
+vx 201326609 0 me.inputPoint.v[0]
+vy 201326609 0 me.inputPoint.v[1]
+vz 201326609 0 me.inputPoint.v[2]
+upx 201326609 0 me.inputPoint.up[0]
+upy 201326609 0 me.inputPoint.up[1]
+upz 201326609 0 me.inputPoint.up[2]
+?

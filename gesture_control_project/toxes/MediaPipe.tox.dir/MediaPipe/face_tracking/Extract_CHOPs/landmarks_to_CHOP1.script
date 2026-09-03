@@ -1,0 +1,20 @@
+1
+{
+   rate = 60
+   start = 0
+   tracklength = 478
+   tracks = 3
+   {
+      name = chan1
+      data_rle = @478 0 
+   }
+   {
+      name = chan2
+      data_rle = @478 0 
+   }
+   {
+      name = chan3
+      data_rle = @478 0 
+   }
+
+}

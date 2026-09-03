@@ -1,0 +1,14 @@
+?
+pageindex 67108864 1
+hmode 67108864 fill
+vmode 67108864 fill
+alignorder 67108864 1
+clickthrough 67108864 on
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67108881 0 parent.Annotate.BodyColor[0]
+bgcolorg 67108881 0 parent.Annotate.BodyColor[1]
+bgcolorb 67108881 0 parent.Annotate.BodyColor[2]
+bgalpha 67108881 0 parent.Annotate.par.Backcoloralpha
+borderover 67108864 off
+?

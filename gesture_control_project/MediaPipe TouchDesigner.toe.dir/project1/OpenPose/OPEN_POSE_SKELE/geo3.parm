@@ -1,0 +1,16 @@
+?
+instancing 67108864 on
+instancetop 67108864 BONE_X_Y
+instancetx 67108864 r
+instancety 67108864 g
+instancetz 67108864 b
+instancerop 67108864 BONE_ROT
+instancerz 67108864 r
+instancesop 67108864 BONE_SCALE
+instancesx 67108864 g
+instancecolorop 67108864 BONE_colors
+instancer 67108864 r
+instanceg 67108864 g
+instanceb 67108864 b
+material 67108864 null38
+?

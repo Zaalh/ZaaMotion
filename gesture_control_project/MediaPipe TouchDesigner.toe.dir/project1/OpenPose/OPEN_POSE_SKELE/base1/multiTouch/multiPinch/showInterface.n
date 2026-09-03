@@ -1,0 +1,5 @@
+COMP:button
+tile 1016 -91 128 123
+flags =  viewer 1 activate on parlanguage 0
+color 0.55 0.55 0.55 
+end

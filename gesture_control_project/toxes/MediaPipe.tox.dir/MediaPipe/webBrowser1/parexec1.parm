@@ -1,0 +1,7 @@
+?
+fromop 201326609 "" parent()
+op 67108881 .. parent.WebBrowser
+pars 67108864 "Goback Goforward Reloadsrc Reload Address Search Sendjavascript Restart Help"
+builtin 67108864 off
+defaultreadencoding 67108864 cp1252
+?

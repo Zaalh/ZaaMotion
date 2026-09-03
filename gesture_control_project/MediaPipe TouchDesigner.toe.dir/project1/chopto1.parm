@@ -1,0 +1,5 @@
+?
+chop 67108864 trim1
+latestsample 67108864 off
+output 67108864 rowperchan
+?

@@ -1,0 +1,26 @@
+?
+pageindex 67108864 2
+w 67108864 410
+h 67108864 92
+layer 67108864 1
+leftanchor 67108864 1
+horigin 67108864 1
+bottomanchor 67108864 1
+vorigin 67108864 1
+display 67108913 on parent().par.display
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67108864 0.04
+bgcolorg 67108864 0.04
+bgcolorb 67108864 0.04
+bgalpha 67108864 0.2
+topsmoothness 67108864 mipmap
+borderar 67108864 0.3
+borderag 67108864 0.3
+borderab 67108864 0.3
+leftborder 67108864 bordera
+rightborder 67108864 bordera
+bottomborder 67108864 bordera
+topborder 67108864 bordera
+borderover 67108864 off
+?

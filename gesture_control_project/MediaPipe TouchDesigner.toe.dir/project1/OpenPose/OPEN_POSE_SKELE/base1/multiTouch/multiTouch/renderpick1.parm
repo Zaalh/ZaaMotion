@@ -1,0 +1,10 @@
+?
+strategy 67108864 always
+rendertop 67108864 renderpass1
+allowmulticamera 67108864 off
+usepickableflags 67108864 off
+includenonpickable 67108864 off
+mergeinputdat 67108864 on
+callbacks 67108864 renderpick2_callbacks1
+position 67108864 worldspace
+?

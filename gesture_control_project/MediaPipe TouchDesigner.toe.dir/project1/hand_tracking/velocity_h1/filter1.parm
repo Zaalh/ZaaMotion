@@ -1,0 +1,7 @@
+?
+width 67109379 0.43 parent().par.Width
+spike 67108864 0.1
+ramprate 201326609 60 me.time.rate
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

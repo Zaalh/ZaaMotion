@@ -1,0 +1,7 @@
+DAT:text
+tile 350 -1945 130 90
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+dock transformationMatricies
+view 8 0 1 1 1 0 -12.359 0 0 1 1
+end

@@ -1,0 +1,33 @@
+?
+pageindex 67108864 11
+updatecs 67108864 on
+sops 67108864 ./select_sop
+friction 67108864 0
+rest 67108864 0.9
+ccd 67108864 on
+bulletfb 67108864 ./bulletFeedback
+tx 67108880 -3.9 "3.9 * (me.digits-3)"
+ty 67108864 0.3
+tz 67108864 0
+material 67108864 ./phong1
+parentshortcut 67109120 Disc
+clone 67108864 xtouch1
+Sop 67108928 superquad
+Texture 67108928 ./number
+Touchscale 67108928 off
+Touchrz 67108928 off
+Touchscalemax 67108928 3
+Resetposx 67108945 -7.8 "3.9 * (me.digits-3)"
+Resetposy 67108928 0.3
+Resetposz 67108928 0
+Drag 67109184 off
+Touches 67109184 0
+Downu 67109184 0.457031
+Downv 67109184 0.6625
+U 67109184 0.791406
+V 67109184 0.277778
+Downx 67108928 -1.89878
+Downy 67108928 3.79148
+X 67108928 6.81956
+Y 67108928 -2.97913
+?

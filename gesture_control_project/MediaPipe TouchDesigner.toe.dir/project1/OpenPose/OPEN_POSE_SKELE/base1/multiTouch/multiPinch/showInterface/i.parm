@@ -1,0 +1,6 @@
+?
+chanperexpr 67108864 2
+limitexpr 67108864 on
+expr0expr 201326609 0 me.inputVal+2*me.inputs[0][1][0]
+autoexportroot 201326609 "" me.parent()
+?

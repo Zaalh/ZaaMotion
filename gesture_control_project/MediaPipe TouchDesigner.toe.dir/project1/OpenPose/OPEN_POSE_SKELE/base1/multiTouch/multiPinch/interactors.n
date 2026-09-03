@@ -1,0 +1,9 @@
+DAT:null
+tile 1725 -55 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	opfind1
+}
+color 0.55 0.55 0.55 
+end

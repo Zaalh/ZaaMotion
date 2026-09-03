@@ -1,0 +1,6 @@
+?
+output 67108864 result
+filter 67108864 $.objectResults.detections
+expression 201326592 me.results
+language 67108864 json
+?

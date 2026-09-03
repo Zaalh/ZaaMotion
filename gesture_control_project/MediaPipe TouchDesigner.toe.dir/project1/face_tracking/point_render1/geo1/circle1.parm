@@ -1,0 +1,10 @@
+?
+radx 67109379 0.02 parent.PointRender.par.Pointsize
+rady 67109379 0.02 parent.PointRender.par.Pointsize
+tx 67108913 0 -me.par.radx/2
+ty 67108913 0 "-me.par.radx/2 +.015"
+tz 67108896 0
+anchoru 67108864 0.25
+anchorv 67108864 0
+divs 67108864 20
+?

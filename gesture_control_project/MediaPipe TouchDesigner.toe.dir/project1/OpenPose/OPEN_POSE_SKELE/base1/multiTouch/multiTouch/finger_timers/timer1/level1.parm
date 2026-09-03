@@ -1,0 +1,8 @@
+?
+pageindex 67108864 4
+clampinput 67108864 clamp
+highg 67108913 0 1-op('get_select')[0]
+highb 67108913 0 1-op('get_select')[0]
+stepping 67108864 on
+brightness2 67108913 1 op('math_brightness')[0]
+?

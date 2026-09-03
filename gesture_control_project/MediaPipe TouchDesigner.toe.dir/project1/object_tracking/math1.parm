@@ -1,0 +1,7 @@
+?
+pageindex 67108864 2
+fromrange1 67108864 0
+fromrange2 67108881 1 op('resolution')['width']
+scope 67108864 "x width"
+autoexportroot 201326609 "" parent()
+?

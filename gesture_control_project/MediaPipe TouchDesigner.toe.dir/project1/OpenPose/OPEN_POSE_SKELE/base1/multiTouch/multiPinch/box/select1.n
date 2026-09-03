@@ -1,0 +1,9 @@
+CHOP:select
+tile 785 -185 130 90
+flags =  current on viewer 1 parlanguage 0
+inputs
+{
+0 	merge1
+}
+color 0.55 0.55 0.55 
+end

@@ -1,0 +1,11 @@
+?
+pageindex 67108864 1
+fromop 201326609 "" parent()
+op 67108913 /sys/TDResources parent.DocsHelper.par.Palettecomp.eval()
+pars 67108864 Help
+valuechange 67108864 off
+builtin 67108864 off
+defaultreadencoding 67108864 cp1252
+loadonstart 67108864 on
+language 67108864 python
+?

@@ -1,0 +1,9 @@
+?
+pageindex 67108864 3
+Tx 67108928 2.04195
+Ty 67108928 -7.57507
+Dragminx 67108977 0 "op('box/out1').min[0] + .5"
+Dragmaxx 67108977 0 "op('box/out1').max[0] - .5"
+Dragminy 67108977 0 "op('box/out1').min[1] + .5"
+Dragmaxy 67108977 0 "op('box/out1').max[1] - .5"
+?

@@ -1,0 +1,14 @@
+DAT:merge
+tile -150 100 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	originX
+1 	originY
+2 	width
+3 	height
+4 	score
+}
+color 0.55 0.55 0.55 
+view 8 0 1 1 1 0 0 0 0 1 1
+end

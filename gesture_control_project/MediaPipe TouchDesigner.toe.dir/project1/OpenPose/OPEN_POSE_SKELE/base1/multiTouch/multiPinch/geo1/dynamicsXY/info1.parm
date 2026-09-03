@@ -1,0 +1,5 @@
+?
+op 67108864 friction_stop
+childcooktime 67108864 on
+autoexportroot 201326609 "" me.parent()
+?

@@ -1,0 +1,6 @@
+?
+chops 67108864 normalized_data
+channames 67108864 "h1:ring_finger_mcp* h2:ring_finger_mcp* *thumb_tip* *index_finger_tip*"
+renameto 67108864 "right_wrist:x right_wrist:y right_wrist:z left_wrist:x left_wrist:y left_wrist:z"
+autoexportroot 201326609 "" parent()
+?

@@ -1,0 +1,6 @@
+COMP:base
+v 938.276 299.18 0.0532153
+tile -1425 1650 160 130
+flags =  parlanguage 0
+color 0.55 0.55 0.55 
+end

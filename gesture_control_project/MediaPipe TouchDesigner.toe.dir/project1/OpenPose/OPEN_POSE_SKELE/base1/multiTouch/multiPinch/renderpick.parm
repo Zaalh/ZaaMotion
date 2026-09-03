@@ -1,0 +1,8 @@
+?
+strategy 67108864 always
+rendertop 67108864 render1
+allowmulticamera 67108864 off
+includenonpickable 67108864 off
+mergeinputdat 67108864 on
+callbacks 67108864 renderpick1_callbacks
+?

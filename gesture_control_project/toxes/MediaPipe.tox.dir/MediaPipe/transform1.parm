@@ -1,0 +1,5 @@
+?
+tx 67108881 0 absTime.seconds*.5
+ty 67108864 0
+extend 67108864 repeat
+?

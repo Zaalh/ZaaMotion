@@ -1,0 +1,23 @@
+?
+pages 2 Config State
+772804871 Sop SOP 1 1 0 0 1 1 1 2 0 ./rectangle "" Config 1
+772804869 Reset Reset 1 1 0 0 1 1 1 2 0 "" "" Config 6
+772804874 Texture Texture 1 1 0 0 1 1 1 2 0 ./texture "" Config 0
+772804867 Touchscale "Enable Two Touch Scale" 1 1 0 0 1 1 1 2 1 "" "" Config 2
+772804867 Touchrz "Enable Two Touch Rotate Z" 1 1 0 0 1 1 1 2 1 "" "" Config 5
+772804865 Touchscalemin "Minimum Touch Scale" 1 1 0.1 0 1 1 1 2 0.5 "" "" Config 3
+772804865 Touchscalemax "Maximum Touch Scale" 1 1 0 0 1 100 10 2 5 "" "" Config 4
+772804865 Resetrz "Reset Rotate Z" 1 1 -180 -180 1 180 180 2 0 "" "" Config 8
+772804865 Resetscale "Reset Scale" 1 1 0 0 1 1 1 2 1 "" "" Config 7
+772813569 Resetpos "Reset Position" 1 1 0 -10 1 1 -10 1 0 -10 1 1 10 1 0 -10 1 1 10 2 0 "" "" 2 0 "" "" 2 0 "" "" Config 9
+772804867 Drag Drag 1 1 0 0 1 1 1 2 0 "" "" State 0
+772804866 Touches Touches 1 3 0 0 1 1 10 2 0 "" "" State 1
+772804865 Downu "Down U" 1 1 0 0 1 1 1 2 0 "" "" State 2
+772804865 Downv "Down V" 1 1 0 0 1 1 1 2 0 "" "" State 3
+772804865 U U 1 1 0 0 1 1 1 2 0 "" "" State 4
+772804865 V V 1 1 0 0 1 1 1 2 0 "" "" State 5
+772804865 Downx "Down X" 1 1 0 -10 1 1 10 2 0 "" "" State 6
+772804865 Downy "Down Y" 1 1 0 -10 1 1 10 2 0 "" "" State 7
+772804865 X X 1 1 0 -10 1 1 10 2 0 "" "" State 8
+772804865 Y Y 1 1 0 -10 1 1 10 2 0 "" "" State 9
+?

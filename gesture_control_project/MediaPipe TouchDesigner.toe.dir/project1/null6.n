@@ -1,0 +1,9 @@
+TOP:null
+tile 325 -1550 130 72
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	image_segmentation/selfie
+}
+color 0.55 0.55 0.55 
+end

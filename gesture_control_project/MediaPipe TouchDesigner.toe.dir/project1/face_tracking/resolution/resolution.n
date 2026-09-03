@@ -1,0 +1,9 @@
+CHOP:null
+tile -350 -250 130 90
+flags =  picked on current on parlanguage 0
+inputs
+{
+0 	merge4
+}
+color 0.55 0.55 0.55 
+end

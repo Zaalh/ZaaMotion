@@ -1,0 +1,11 @@
+?
+fromop 201326609 "" parent()
+op 67108881 "" parent()
+pars 67108864 *
+valuechange 67108864 off
+valueschanged 67108864 on
+onpulse 67108864 off
+builtin 67108864 off
+syncfile 67108864 on
+language 67108864 python
+?

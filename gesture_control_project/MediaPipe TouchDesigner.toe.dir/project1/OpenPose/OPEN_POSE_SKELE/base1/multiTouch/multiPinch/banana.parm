@@ -1,0 +1,19 @@
+?
+pageindex 67108864 7
+tx 67108913 -3.3 op('./pos')['x','position']
+ty 67108913 0 op('./pos')['y','position']
+tz 67108896 0.5
+sx 67108864 2.5
+sy 67108864 2.5
+sz 67108864 2.5
+instancerottoforward 67108864 posz
+instancecolorpremult 67108864 alreadypremult
+material 67108864 ./phong1
+clone 67108864 geo1
+Sop 67108928 transform1
+Resetposx 67108928 7.1
+Resetposy 67108928 2.66
+Texture 67108944 moviefilein1 'maps/out1'
+Resetscale 67108928 1
+Dposduv 67108928 24
+?

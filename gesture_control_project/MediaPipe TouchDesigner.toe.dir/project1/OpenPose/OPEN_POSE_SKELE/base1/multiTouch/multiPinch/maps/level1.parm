@@ -1,0 +1,5 @@
+?
+clampinput 67108864 clamp
+invert 67108864 0.864
+filtertype 67108864 mipmap
+?

@@ -1,0 +1,7 @@
+?
+fromop 201326609 "" parent()
+op 67108864 swap
+pars 67108864 Value1
+onpulse 67108864 off
+language 67108864 python
+?

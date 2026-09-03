@@ -1,0 +1,17 @@
+?
+active 67109379 on parent.WebBrowser.par.Active
+url 67108881 parent().par.Address parent.WebBrowser.par.Address
+reloadsrc 67109411 0 parent.WebBrowser.par.Reloadsrc
+updatewhenloaded 67109379 off parent.WebBrowser.par.Updatewhenloaded
+transparent 67109379 off parent.WebBrowser.par.Transparent
+audio 67109379 off parent.WebBrowser.par.Audio
+mediastream 67108864 on
+maxrenderrate 67108864 60
+numbuffers 67108864 3
+options 67108864 --remote-debugging-port=9222
+autorestart 67109379 off parent.WebBrowser.par.Autorestart
+autorestartpulse 67109379 0 parent(2).par.Reset
+outputresolution 67108864 custom
+resolutionw 67108913 1280 parent.WebBrowser.width
+resolutionh 67108913 720 parent.WebBrowser.height
+?

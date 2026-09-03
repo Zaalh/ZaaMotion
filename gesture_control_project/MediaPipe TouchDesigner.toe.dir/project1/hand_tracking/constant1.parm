@@ -1,0 +1,6 @@
+?
+const0name 67108864 hand_distance
+const0value 67108881 0 "math.sqrt(pow((op('select14')['left_wrist:x'] - op('select14')['right_wrist:x']), 2) +    pow((op('select14')['left_wrist:y'] - op('select14')['right_wrist:y']), 2) +    pow((op('select14')['left_wrist:z'] - op('select14')['right_wrist:z']), 2))"
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" parent()
+?

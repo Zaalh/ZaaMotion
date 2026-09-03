@@ -1,0 +1,17 @@
+?
+text 67108913 "" parent().digits
+legacyparsing 67108864 on
+chopvaluereplace 67108864 on
+legacyfontselection 67108864 on
+dispmethod 67108864 polygon
+fontsizex 67108864 51
+fontsizexunit 67108864 pixels
+fontsizeyunit 67108864 pixels
+linespacing 67108864 -23.5
+fontcolorr 67108864 0.2
+fontcolorg 67108864 0.2
+fontcolorb 67108864 0.2
+resolutionw 67108864 40
+resolutionh 67108864 40
+resmult 67108864 off
+?

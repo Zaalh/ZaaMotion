@@ -1,0 +1,18 @@
+1
+3
+15
+u 0.635653
+v 0.77886
+trueu 0.635653
+truev 0.77886
+rollu 0.0484754
+rollv 0.958275
+radioname sshowInterface
+lradioname sshowInterface
+mradioname s0
+rradioname s0
+children 8
+screenw 1280
+screenh 720
+screenwm 1280
+screenhm 720

@@ -1,0 +1,5 @@
+?
+rotate 67108913 0 "0 if not op('etime')[0,0] else -90*op('etime')[0,0]"
+premultrgbbyalpha 67108864 off
+limittiles 67108864 on
+?

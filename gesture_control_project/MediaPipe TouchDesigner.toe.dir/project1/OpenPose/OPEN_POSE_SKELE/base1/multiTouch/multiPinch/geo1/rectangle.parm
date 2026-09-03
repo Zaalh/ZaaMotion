@@ -1,0 +1,5 @@
+?
+sizex 67108896 2
+sizey 67108913 2 "2*op(parent().par.Texture).aspectHeight / op(parent().par.Texture).aspectWidth"
+reverseanchors 67108864 on
+?

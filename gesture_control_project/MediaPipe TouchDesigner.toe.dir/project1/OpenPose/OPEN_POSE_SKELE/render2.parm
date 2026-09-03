@@ -1,0 +1,7 @@
+?
+pageindex 67108864 6
+camera 67108864 cam2
+geometry 67108864 "geo3 geo4"
+resolutionw 67108881 1280 op('in2')[0,0].val
+resolutionh 67108881 720 op('in2')[1,0].val
+?

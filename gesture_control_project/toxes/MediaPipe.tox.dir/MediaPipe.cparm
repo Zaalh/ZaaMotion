@@ -1,0 +1,63 @@
+?
+pages 9 MediaPipe "Face Detection" "Facial Landmarks" Hands Pose Objects "Image Classification" "Image Segmentation" "Image Embedder"
+772804869 Reset Reset 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 5
+1846546703 Webcam Webcam 1 1 0 0 1 1 1 2 0 False "" MediaPipe 4097 6 "T's iPhone Camera" "T's iPhone Camera" "Camo Camera" "Camo Camera" "mmhmm Studio Camera" "mmhmm Studio Camera" "FaceTime HD Camera (3A71:F4B5)" "FaceTime HD Camera (3A71:F4B5)" "OBS Virtual Camera" "OBS Virtual Camera" "NDI Virtual Camera" "NDI Virtual Camera" 0 2 tdu.TableMenu(me.findChildren(name='webcam_menu')[0])
+772804866 Mediapipeport "Mediapipe Port" 1 3 1 1 3 65535 65535 2 3002 "" "" MediaPipe 4
+772804879 Posemodeltype "Pose Model Type" 1 1 0 0 1 1 1 2 0 "" "" Pose 4097 3 lite Lite full Full heavy Heavy 0
+-1374678781 Showoverlays "Show overlays" 1 1 0 0 1 1 1 2 1 "" "" MediaPipe 22
+772804867 Detectfaces "Detect faces simple" 1 1 0 0 1 1 1 2 1 "" "" MediaPipe 15
+772804867 Detectposes "Detect poses" 1 1 0 0 1 1 1 2 1 "" "" MediaPipe 11
+772804867 Detectgestures "Detect hands" 1 1 0 0 1 1 1 2 1 "" "" MediaPipe 9
+772804866 Fnumfaces "Max Number of  Faces" 1 3 1 1 1 1 5 2 1 "" "" "Facial Landmarks" 0
+772804867 Fblendshapes "Output Blend Shapes" 1 1 0 0 1 1 1 2 1 "" "" "Facial Landmarks" 1
+772804867 Ftransmtrx "Output Transformation Matricies" 1 1 0 0 1 1 1 2 1 "" "" "Facial Landmarks" 2
+772804865 Fdetectconf "Min Detection Confidence" 1 3 0 0 3 1 1 2 0.5 "" "" "Facial Landmarks" 3
+772804865 Fpresconf "Min Presence Confidence" 1 3 0 0 3 1 1 2 0.5 "" "" "Facial Landmarks" 4
+772804865 Ftrackconf "Min Tracking Confidence" 1 3 0 0 3 1 1 2 0.5 "" "" "Facial Landmarks" 5
+772804866 Gnumhands "Max Number of Hands" 1 3 1 1 1 1 2 2 2 "" "" Hands 0
+772804865 Hdetectconf "Min Detection Confidence" 1 3 0 0 3 1 1 2 0.5 "" "" Hands 1
+772804865 Hpresconf "Min Presence Confidence" 1 3 0 0 3 1 1 2 0.5 "" "" Hands 2
+772804865 Htrackconf "Min Tracking Confidence" 1 3 0 0 3 1 1 2 0.5 "" "" Hands 3
+-1374678763 Gestures Gestures 1 1 0 0 1 1 1 2 0 "" "" Hands 4
+772804866 Gnumgestures "Num Gestures" 1 3 0 0 1 1 2 2 2 "" "" Hands 5
+772804865 Gscore "Min Gesture Score" 1 3 0 0 3 1 1 2 0.5 "" "" Hands 6
+772804866 Onumobjects "Max Num Objects (-1 is all)" 1 3 -1 -1 1 1 5 2 -1 "" "" Objects 1
+772804865 Oscore "Minimum Object Score" 1 3 0 0 3 1 1 2 0.5 "" "" Objects 2
+772804867 Detectobjects "Detect objects" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 13
+772804865 Pdetectconf "Min Detection Confidence" 1 1 0 0 1 1 1 2 0.5 "" "" Pose 2
+772804865 Ppresconf "Min Presence Confidence" 1 1 0 0 1 1 1 2 0.5 "" "" Pose 3
+772804865 Ptrackconf "Min Tracking Confidence" 1 1 0 0 1 1 1 2 0.5 "" "" Pose 4
+772804879 Omodeltype "Object Model Type" 1 1 0 0 1 1 1 2 0 full "" Objects 4097 3 lite "Lite (SSDMobileNet-V2)" full "Full (EfficientDet-Lite0)" accurate "Accurate (EfficientDet-Lite2)" 0
+772804867 Detectfacelandmarks "Detect facial landmarks" 1 1 0 0 1 1 1 2 1 "" "" MediaPipe 7
+772804865 Fdminconf "Min Detection Confidence" 1 3 0 0 3 1 1 2 0.5 "" "" "Face Detection" 1
+772804865 Fdminsuppression "Min Overlap Suppression" 1 3 0 0 3 1 1 2 0.3 "" "" "Face Detection" 2
+772804879 Fdmodeltype "Detection Model Type" 1 1 0 0 1 1 1 2 0 shortrange "" "Face Detection" 4097 1 shortrange "Short range (selfie)" 0
+772804867 Detectimages "Classify images" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 17
+772804866 Inumoresults "Max Num Results (-1 is all)" 1 3 -1 -1 1 1 5 2 -1 "" "" "Image Classification" 1
+772804866 Iscore Iscore 1 3 0 0 3 1 1 2 0 "" "" "Image Classification" 0
+772804879 Imodeltype "Classification Model Type" 1 1 0 0 1 1 1 2 0 full "" "Image Classification" 4097 2 full "Full (EfficientDet-Lite0)" accurate "Accurate (EfficientDet-Lite2)" 2
+772804867 Detectsegments "Image segmentation" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 21
+772804879 Smodeltype "Segmentation Model Type" 1 1 0 0 1 1 1 2 0 selfieMulticlass "" "Image Segmentation" 4097 5 selfieSquare "Selfie (square)" selfieLandscape "Selfie (landscape)" hairSegmenter "Hair segmentation" selfieMulticlass "Selfie Multiclass" deepLabV3 deepLabV3 0
+-1374674175 Scolor0 "Background Color" 1 3 0 0 3 1 1 3 0 0 3 1 1 3 0 0 3 1 1 2 0 "" "" 2 0 "" "" 2 0 "" "" "Image Segmentation" 2
+772809473 Scolor5 "Accessories Color" 1 3 0 0 3 1 1 3 0 0 3 1 1 3 0 0 3 1 1 2 0 "" "" 2 1 "" "" 2 1 "" "" "Image Segmentation" 8
+772809473 Scolor1 "Hair color" 1 3 0 0 3 1 1 3 0 0 3 1 1 3 0 0 3 1 1 2 0.76 "" "" 2 0 "" "" 2 0.13 "" "" "Image Segmentation" 4
+772809473 Scolor2 "Body Skin Color" 1 3 0 0 3 1 1 3 0 0 3 1 1 3 0 0 3 1 1 2 1 "" "" 2 0 "" "" 2 1 "" "" "Image Segmentation" 5
+772809473 Scolor3 "Face Skin Color" 1 3 0 0 3 1 1 3 0 0 3 1 1 3 0 0 3 1 1 2 1 "" "" 2 0.77 "" "" 2 0 "" "" "Image Segmentation" 6
+772809473 Scolor6 "Selfie Color" 1 3 0 0 3 1 1 3 0 0 3 1 1 3 0 0 3 1 1 2 1 "" "" 2 1 "" "" 2 1 "" "" "Image Segmentation" 3
+772809473 Scolor4 "Clothes Color" 1 3 0 0 3 1 1 3 0 0 3 1 1 3 0 0 3 1 1 2 0 "" "" 2 1 "" "" 2 0 "" "" "Image Segmentation" 7
+772935939 Sshowmulticlassbackgroundonly "Show Multiclass Background Only" 1 1 0 0 1 1 1 2 0 "" "" "Image Segmentation" 1 "me.par.Smodeltype == 'selfieMulticlass'"
+772804867 Wflip "Horizontal Flip" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 2
+772804867 Autoport "Auto Select Port number" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 3
+772804866 Pnumposes "Num Poses" 1 1 0 1 1 1 5 2 1 "" "" Pose 1
+772804867 Detectimageembeddings "Detect image embeddings" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 19
+772804879 Iemodeltype "Embedder Model Type" 1 1 0 0 1 1 1 2 0 large "" "Image Embedder" 4097 2 small "Small (MobileNet V3 Small)" large "Large  (MobileNet V3 Large)" 0
+772821505 Resolution Resolution 1 1 0 0 1 1 1 1 0 0 1 1 1 2 0 "" "" 2 0 "" "" MediaPipe 1
+-1374678779 Generatefacelandmarksgui "Generate GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 6
+-1374678779 Generatehandgui "Generate GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 8
+-1374678779 Generateposegui "Generate GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 10
+-1374678779 Generateobjectsgui "Generate GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 12
+-1374678779 Geneartesimplefacegui "Genearte GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 14
+-1374678779 Generateimageclasifygui "Generate GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 16
+-1374678779 Generateimagesegmentationgui "Generate GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 20
+-1374678779 Generateimageembeddingsgui "Generate GUI" 1 1 0 0 1 1 1 2 0 "" "" MediaPipe 18
+?

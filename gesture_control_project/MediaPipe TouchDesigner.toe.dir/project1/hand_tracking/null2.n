@@ -1,0 +1,10 @@
+SOP:null
+tile 500 -225 130 90
+flags =  parlanguage 0
+inputs
+{
+0 	attribcreate1
+}
+color 0.55 0.55 0.55 
+view 29 0.2 1 1 0 0 1 0 0 1 2.22222 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 -0 -0 -4.55779 1 16 1 1 1 195 4883 1 -1 1 1 11 0 0 0 4 0 1
+end

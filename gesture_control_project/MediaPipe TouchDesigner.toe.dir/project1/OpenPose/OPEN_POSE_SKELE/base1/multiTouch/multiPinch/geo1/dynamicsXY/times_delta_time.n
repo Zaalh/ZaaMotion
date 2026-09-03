@@ -1,0 +1,12 @@
+CHOP:math
+tile 1285 -15 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	forces
+1 	time_slice
+2 	logic_mute_force
+}
+color 0.55 0.55 0.55 
+view 5 -1 1 0.954545 -1.5 1.5 4 2 8600 3 0
+end

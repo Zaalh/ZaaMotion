@@ -1,0 +1,14 @@
+1
+compinputs
+{
+0 	""
+	background
+	TOP
+1 	resync_cache
+	original_video
+	TOP
+2 	MediaPipe/video
+	segmentation_mask
+	TOP
+}
+end

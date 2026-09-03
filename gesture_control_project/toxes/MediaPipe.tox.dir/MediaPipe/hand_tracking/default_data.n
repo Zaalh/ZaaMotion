@@ -1,0 +1,6 @@
+DAT:text
+tile -1125 275 130 90
+flags =  viewer 1 parlanguage 0
+color 0.75 0.75 0.75 
+view 8 0 1 1 1 0 -67.6413 0 0 1 1
+end

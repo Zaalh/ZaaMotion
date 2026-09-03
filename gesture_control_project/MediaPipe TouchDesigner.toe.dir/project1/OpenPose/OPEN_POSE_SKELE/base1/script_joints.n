@@ -1,0 +1,12 @@
+DAT:script
+tile -7650 945 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	POSES
+1 	BONE_CONNECTIONS
+2 	JOINT_COLORS_INFO_
+}
+color 0.55 0.55 0.55 
+view 8 0 1 1 1 0 0 0 0 1 1
+end

@@ -1,0 +1,10 @@
+TOP:out
+tile 675 1575 130 90
+flags =  display on parlanguage 0
+inputs
+{
+0 	bg
+}
+color 0.55 0.55 0.55 
+view 3 0.0104978 -0 1 4 0 1 0 0
+end

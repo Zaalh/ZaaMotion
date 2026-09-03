@@ -1,0 +1,5 @@
+TOP:render
+tile 1263 -1128 130 90
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+end

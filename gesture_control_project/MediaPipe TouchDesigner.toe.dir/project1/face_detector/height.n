@@ -1,0 +1,10 @@
+DAT:json
+tile -350 200 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	json12
+}
+color 0.55 0.55 0.55 
+view 8 0 1 1 1 0 0 0 0 1 1
+end

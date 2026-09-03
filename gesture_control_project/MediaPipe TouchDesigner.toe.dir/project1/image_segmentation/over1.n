@@ -1,0 +1,10 @@
+TOP:over
+tile 750 425 130 72
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	comp2
+1 	resolution1
+}
+color 0.55 0.55 0.55 
+end

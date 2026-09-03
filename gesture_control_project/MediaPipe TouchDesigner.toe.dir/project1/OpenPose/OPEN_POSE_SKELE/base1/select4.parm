@@ -1,0 +1,9 @@
+?
+extractrows 67108864 byindex
+rowindexstart 67108864 1
+rowindexend 201326609 0 "me.inputTable.numRows - 1"
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+extractcols 67108864 byindex
+colindexend 201326608 2 "me.inputTable.numCols - 1"
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+?

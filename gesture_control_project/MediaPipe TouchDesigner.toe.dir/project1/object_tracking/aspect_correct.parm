@@ -1,0 +1,6 @@
+?
+pageindex 67108864 3
+gain 67108881 1 op('resolution')['height']/op('resolution')['width']
+scope 67108864 "y height"
+autoexportroot 201326609 "" parent()
+?

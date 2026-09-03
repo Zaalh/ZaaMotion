@@ -1,0 +1,9 @@
+CHOP:analyze
+tile 415 -115 130 90
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	sopto2
+}
+color 0.55 0.55 0.55 
+end

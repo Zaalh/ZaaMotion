@@ -1,0 +1,14 @@
+?
+rord 67108864 zxy
+tx 67108864 -8
+ty 67108864 4.9
+tz 67108864 0.15
+pxform 67108864 on
+instancerottoforward 67108864 posz
+instancecolorpremult 67108864 alreadypremult
+material 67108864 ./mat
+clone 67108881 geobinary "'' if op('/geoPanel/geobinary')==None  else '/geoPanel/geobinary'"
+Panel 67108928 ./binary
+Sop 67108928 ./rectangle
+Panpergeo 67108928 50
+?

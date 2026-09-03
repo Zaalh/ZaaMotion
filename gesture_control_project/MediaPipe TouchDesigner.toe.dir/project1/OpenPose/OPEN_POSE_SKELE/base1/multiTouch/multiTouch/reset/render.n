@@ -1,0 +1,10 @@
+SOP:null
+tile 185 5 130 90
+flags =  viewer 1 render on display on parlanguage 0
+inputs
+{
+0 	rectangle1
+}
+color 0.55 0.55 0.55 
+view 41 0.2 1 1 0 0 4.31779 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 14 1 1 1 195 787 1 -1 1 1 0 0 1 0 1
+end

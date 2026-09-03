@@ -1,0 +1,8 @@
+?
+crname 67108881 lips op('facial_feature_prims')[me.digits,0]
+usenumber 67108864 on
+pattern 67108881 op('table1')[me.digits-1,0] op('facial_feature_prims')[me.digits,1]
+rangestart 67108864 0
+rangeend 201326609 0 "me.inputs[0].numPrims if me.par.entity == 'primitive' else me.inputs[0].numPoints"
+boundtype 67108864 usebobject
+?

@@ -1,0 +1,9 @@
+TOP:level
+tile 170 9 130 105
+flags =  viewer 1 parlanguage 0
+inputs
+{
+0 	moviein1
+}
+color 0.55 0.55 0.55 
+end

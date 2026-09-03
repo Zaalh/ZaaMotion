@@ -1,0 +1,6 @@
+?
+filter 67108864 "$.poseResults.landmarks..['x', 'y', 'z']"
+expression 201326609 "" me.results
+outputformat 67108864 table
+language 67108864 json
+?

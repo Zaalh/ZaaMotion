@@ -1,0 +1,8 @@
+?
+wavetype 67108864 const
+length 67108864 21
+amp 67108864 0
+channelname 67108864 "x y z active"
+rate 201326609 60 me.time.rate
+autoexportroot 201326609 "" parent()
+?

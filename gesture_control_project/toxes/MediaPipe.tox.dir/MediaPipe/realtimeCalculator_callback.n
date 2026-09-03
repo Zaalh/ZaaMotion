@@ -1,0 +1,7 @@
+DAT:text
+tile 1875 -950 130 90
+flags =  viewer 1 parlanguage 0
+color 0.55 0.55 0.55 
+dock realtimeCalculatorCHOP
+view 8 0 1 1 1 0 -5.9112 0 0 1 1
+end

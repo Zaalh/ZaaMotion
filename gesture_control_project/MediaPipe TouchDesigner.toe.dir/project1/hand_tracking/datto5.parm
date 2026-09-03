@@ -1,0 +1,10 @@
+?
+dat 67108864 reorder2
+rowindexend 201326609 0 "me.inputTable.numRows - 1"
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+extractcols 67108864 byindex
+colindexend 201326608 1 "me.inputTable.numCols - 1"
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+firstrow 67108864 ignored
+autoexportroot 201326609 "" parent()
+?

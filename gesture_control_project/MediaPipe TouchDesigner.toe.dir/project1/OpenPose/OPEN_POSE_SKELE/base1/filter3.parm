@@ -1,0 +1,8 @@
+?
+effect 67108913 1 parent.openpose.par.Effect
+width 67108881 1 parent.openpose.par.Effect
+ramprate 201326609 60 me.time.rate
+filterpersample 67108864 on
+timeslice 67108864 on
+autoexportroot 201326609 "" parent()
+?

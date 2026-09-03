@@ -1,0 +1,8 @@
+?
+dat 67108864 json8
+rowindexend 201326609 0 "me.inputTable.numRows - 1"
+rowexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+colindexend 201326609 0 "me.inputTable.numCols - 1"
+colexpr 201326609 "" "re.match('.*',me.inputCell.val) != None"
+autoexportroot 201326609 "" parent()
+?

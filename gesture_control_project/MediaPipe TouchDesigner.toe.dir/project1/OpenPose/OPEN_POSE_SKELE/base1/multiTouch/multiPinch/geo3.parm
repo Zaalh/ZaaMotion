@@ -1,0 +1,18 @@
+?
+tx 67108913 6.98281 op('./pos')['x','position']
+ty 67108913 6.98281 op('./pos')['y','position']
+tz 67108896 0.2
+sx 67108864 2
+sy 67108864 2
+sz 67108864 2
+instancerottoforward 67108864 posz
+instancecolorpremult 67108864 alreadypremult
+material 67108864 ./phong1
+clone 67108864 geo1
+Resetposx 67108928 -0.9
+Resetposy 67108928 3.5
+Texture 67108945 "" 'maps/out'+str(me.digits)
+Touchscalemax 67108928 2.5
+Resetscale 67108928 1
+Dposduv 67108928 24
+?

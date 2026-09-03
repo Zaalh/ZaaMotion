@@ -1,0 +1,53 @@
+?
+pageindex 67108864 7
+w 67108881 1920 me.par.Resolutionw
+h 67108881 1080 me.par.Resolutionh
+display 67108864 off
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+top 67108864 ./Viewer
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+opviewer 67108864 ./video
+externaltox 67108864 toxes/MediaPipe.tox
+reloadcustom 67108864 off
+savebackup 67108864 off
+Webcam 67108928 "FaceTime HD Camera (3A71:F4B5)"
+Mediapipeport 67109184 50088
+Posemodeltype 67108928 full
+Fnumfaces 67108928 2
+Hdetectconf 67108928 0.2
+Hpresconf 67108928 0.2
+Htrackconf 67108928 0.2
+Gscore 67108928 0.2
+Detectobjects 67108928 on
+Pdetectconf 67108928 0.335
+Detectimages 67108928 on
+Imodeltype 67108928 accurate
+Scolor0r 67109184 0
+Scolor0g 67109184 0
+Scolor0b 67109184 0
+Scolor5r 67109184 0
+Scolor5g 67109184 1
+Scolor5b 67109184 1
+Scolor1r 67109184 0.76
+Scolor1g 67109184 0
+Scolor1b 67109184 0.13
+Scolor2r 67109184 1
+Scolor2g 67109184 0
+Scolor2b 67109184 1
+Scolor3r 67109184 1
+Scolor3g 67109184 0.77
+Scolor3b 67109184 0
+Scolor6r 67109184 1
+Scolor6g 67109184 1
+Scolor6b 67109184 1
+Scolor4r 67109184 0
+Scolor4g 67109184 1
+Scolor4b 67109184 0
+Wflip 67108928 on
+Autoport 67108928 off
+Detectimageembeddings 67108928 on
+Resolutionw 67108928 1280
+Resolutionh 67108928 720
+?

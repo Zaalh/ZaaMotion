@@ -1,0 +1,10 @@
+?
+pageindex 67108864 1
+const0name 67108896 left_wrist_velocity
+rate 201326608 60 me.time.rate
+autoexportroot 201326609 "" parent()
+const1name 67108864 right_wrist_velocity
+const1value 67108864 0
+const2name 67108864 pose_tracking:hand_distance
+const2value 67108864 0
+?

@@ -1,0 +1,30 @@
+?
+pageindex 67108864 7
+buttontype 67108866 momentary
+w 67108864 100
+h 67108864 50
+resizecomp 201326609 "" me
+repocomp 201326609 "" me
+bgcolorr 67109137 0 me.par.Bgcolorr
+bgcolorg 67109137 0 me.par.Bgcolorg
+bgcolorb 67109137 0 me.par.Bgcolorb
+bgalpha 67109137 0 me.par.Bgcolora
+top 67109120 ./icon
+topfill 67109120 off
+topsmoothness 67108864 mipmap
+borderover 67108864 off
+multrgb 67108864 off
+crop 67108864 on
+parentshortcut 67108864 binary
+iop0shortcut 67109120 Binary
+iop0op 67109120 ./iparBinary
+clone 67108881 "" "'' if op('/gal/binary')==None  else '/gal/binary'"
+Label 67108928 Label
+Behavior 67108928 toggledown
+Fontauto 67108928 off
+Fontsize 67108928 28
+Texton 67108928 Reset
+Textoff 67108928 Reset
+Mappable 67108928 off
+Push1 67109056 off
+?
